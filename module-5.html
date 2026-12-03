@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>模块五 智能体应用构建 · AI辅助研发提效与智能体应用实战</title>
+<meta name="description" content="模块五：大模型 + 工具调用 + RAG + 工作流：在既有系统上叠加智能体。让学员能在既有系统上，用工具调用、RAG 与工作流骨架装配出一个可评测、有兜底的智能体方案。">
+<meta property="og:title" content="模块五 智能体应用构建 · AI辅助研发提效与智能体应用实战">
+<meta property="og:description" content="模块五：大模型 + 工具调用 + RAG + 工作流：在既有系统上叠加智能体。让学员能在既有系统上，用工具调用、RAG 与工作流骨架装配出一个可评测、有兜底的智能体方案。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E5B43'/%3E%3Ctext x='16' y='22' font-family='Helvetica,Arial' font-size='14' font-weight='700' fill='%23FBFAF7' text-anchor='middle'%3EAI%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="page-module">
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="课程首页">
+      <span class="brand-mark">AI</span>
+      <span class="brand-text"><strong>AI辅助研发提效</strong><em>课程教学网站</em></span>
+    </a>
+    <nav class="nav" id="site-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="syllabus.html">课程大纲</a>
+      <div class="nav-drop" data-drop>
+        <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="mod-menu">
+          八模块<span class="caret" aria-hidden="true"></span>
+        </button>
+        <div class="nav-menu" id="mod-menu"><a class="nav-menu-item" href="module-1.html"><span class="mm-day">D1</span><span class="mm-body"><strong>模块一　AI研发提效全景</strong><em>09:10–10:35 · 85分钟</em></span></a><a class="nav-menu-item" href="module-2.html"><span class="mm-day">D1</span><span class="mm-body"><strong>模块二　AI编码进阶</strong><em>10:45–12:00 · 75分钟</em></span></a><a class="nav-menu-item" href="module-3.html"><span class="mm-day">D1</span><span class="mm-body"><strong>模块三　团队规范与安全红线</strong><em>14:40–15:55 · 75分钟</em></span></a><a class="nav-menu-item" href="module-4.html"><span class="mm-day">D1</span><span class="mm-body"><strong>模块四　深度问题与Harness工程</strong><em>16:05–17:30 · 85分钟</em></span></a><a class="nav-menu-item is-current" href="module-5.html"><span class="mm-day">D2</span><span class="mm-body"><strong>模块五　智能体应用构建</strong><em>09:10–10:35 · 85分钟</em></span></a><a class="nav-menu-item" href="module-6.html"><span class="mm-day">D2</span><span class="mm-body"><strong>模块六　提示词工程实战</strong><em>10:45–12:00 · 75分钟</em></span></a><a class="nav-menu-item" href="module-7.html"><span class="mm-day">D2</span><span class="mm-body"><strong>模块七　综合实战</strong><em>14:30–15:55 · 85分钟</em></span></a><a class="nav-menu-item" href="module-8.html"><span class="mm-day">D2</span><span class="mm-body"><strong>模块八　保密前提下的AI办公实战</strong><em>16:05–17:30 · 85分钟</em></span></a></div>
+      </div>
+      <a href="labs.html">实操工坊</a>
+      <a href="cases.html">案例库</a>
+      <a href="resources.html">速查资源</a>
+      <a href="glossary.html">术语表</a>
+      <a href="quiz.html">自测</a>
+    </nav>
+    <div class="header-side">
+      <a class="progress-pill" href="syllabus.html" data-progress hidden aria-label="学习进度">
+        <span data-progress-num>0</span><em>/8</em>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<nav class="crumbs wrap" aria-label="面包屑">
+  <a href="index.html">首页</a><span>/</span><a href="syllabus.html">课程大纲</a>
+  <span>/</span><span>模块五</span>
+</nav>
+
+<header class="mod-hero" data-day="2">
+  <div class="wrap">
+    <div class="mod-hero-top">
+      <p class="eyebrow">第二天 · 09:10–10:35 · 85分钟</p>
+      <h1><span class="mh-no">模块五</span>智能体应用构建</h1>
+      <p class="mod-sub">大模型 + 工具调用 + RAG + 工作流：在既有系统上叠加智能体</p>
+    </div>
+    <div class="mod-goal">
+      <p class="side-label">本模块目标</p>
+      <p class="goal-text">让学员能在既有系统上，用工具调用、RAG 与工作流骨架装配出一个可评测、有兜底的智能体方案。</p>
+      <ul class="outcome-list"><li>把既有系统接口封装成模型可调用的工具，写出能直接上线的工具描述与返回规范。</li><li>为一个知识型场景画出 RAG 五环链路，并按症状把问题定位到检索侧或生成侧。</li><li>按任务特征选择 ReAct 或 Plan-and-Execute，并判断当前场景是否需要拆多 Agent。</li><li>完成一份含四件套与护栏的《智能体方案设计》，达到下午模块七直接搭建的标准。</li></ul>
+    </div>
+  </div>
+</header>
+
+<div class="wrap mod-layout">
+  <aside class="mod-side" aria-label="本模块目录">
+    <details class="side-details" open>
+      <summary class="side-label">本模块目录</summary>
+      <ol class="side-toc"><li><a href="#s1"><span>01</span>在既有系统上叠加智能体，不从零自建平台</a></li><li><a href="#s2"><span>02</span>模型只决策不执行，工具调用让它从“会说”到“会做”</a></li><li><a href="#s3"><span>03</span>调用准确率由工具描述质量决定</a></li><li><a href="#s4"><span>04</span>查询类优先开放，写操作审慎开放</a></li><li><a href="#s5"><span>05</span>返回体要“模型友好”，封装完再过一遍清单</a></li><li><a href="#s6"><span>06</span>平台渠道型路线：默认走统一模型网关</a></li><li><a href="#s7"><span>07</span>RAG：给模型配一本可查的参考书</a></li><li><a href="#s8"><span>08</span>“答得不好”要拆成“找没找对”和“答没答准”</a></li><li><a href="#s9"><span>09</span>混合检索 + 重排，再让过期文档自动退场</a></li><li><a href="#s10"><span>10</span>宁可拒答，不可编造；每条事实都能溯源</a></li><li><a href="#s11"><span>11</span>ReAct 边想边做，Plan-and-Execute 先规划后执行</a></li><li><a href="#s12"><span>12</span>计划先行换来可确认，反思换来成本</a></li><li><a href="#s13"><span>13</span>80% 的场景不需要多 Agent</a></li><li><a href="#s14"><span>14</span>四件套的组合公式：工作流定骨架，模型在节点做决策</a></li><li><a href="#case"><span>★</span>案例：在既有工单系统上叠加智能分拣助手</a></li><li><a href="#lab"><span>◎</span>实操：设计一个“能自己规划、调工具、完成任务”的智能体方案</a></li><li><a href="#takeaways"><span>✓</span>本模块要点</a></li><li><a href="#cheatsheet"><span>▤</span>一页速查</a></li></ol>
+    </details>
+    <div class="side-actions">
+      <button class="btn btn-small btn-ghost" type="button" data-complete="5" data-complete-label="标记已学完">标记已学完</button>
+      <a class="btn btn-small btn-ghost" href="quiz.html?m=5">本模块自测</a>
+    </div>
+  </aside>
+
+  <article class="mod-body">
+    <section class="map-block">
+      <div class="sec-head"><span class="sec-num">◎</span><div>
+        <p class="kicker">学习地图</p><h2>本模块的三个抓手</h2>
+        <p class="lead">先看全景，再逐节深入——每一节都能独立复习。</p></div></div>
+      <div class="map-grid"><div class="map-card"><span>5.1</span><h4>工具调用</h4><p>把既有系统接口封装成模型可调用的工具</p></div><div class="map-card"><span>5.2</span><h4>RAG 精要</h4><p>五环链路、两个评价面与优化三板斧</p></div><div class="map-card"><span>5.3</span><h4>规划与编排</h4><p>ReAct、Plan-and-Execute、多 Agent 与工作流骨架</p></div></div>
+    </section>
+    <section class="lesson" id="s1">
+  <div class="sec-head"><span class="sec-num">01</span><div>
+    <p class="kicker">模块导读 · 四件套与一条主线</p>
+    <h2>在既有系统上叠加智能体，不从零自建平台</h2>
+    <p class="lead">主线是叠加而非自建；昨天的 Harness 五大组成就是今天的装配标准。</p></div></div>
+  <p class="p">主线：基于公司统一 AI 能力渠道，在既有系统上叠加智能体应用。学习顺序也是装配顺序——先学会把既有系统能力封装成工具，再解决知识从哪来，最后学任务怎么规划、流程怎么编排。</p>
+<ol class="flow"><li><h4>① 工具调用（5.1）</h4><p>把既有系统接口封装成工具，模型才有手脚</p></li><li><h4>② RAG 精要（5.2）</h4><p>把内部规范与历史资料变成可检索的知识</p></li><li><h4>③ 规划与编排（5.3）</h4><p>决定任务怎么拆、流程怎么走</p></li></ol>
+<aside class="callout callout-key"><span class="callout-tag">要点</span><div><h4>模块产出</h4><p>模块结束每组交一份《智能体方案设计》，优秀方案进入下午模块七直接搭建。</p></div></aside>
+</section><section class="lesson" id="s2">
+  <div class="sec-head"><span class="sec-num">02</span><div>
+    <p class="kicker">知识点 5.1 · Function Calling</p>
+    <h2>模型只决策不执行，工具调用让它从“会说”到“会做”</h2>
+    <p class="lead">模型返回的只是调用请求，真正执行动作、控权限、记日志的是你的工程代码。</p></div></div>
+  <ul class="list"><li><strong>不能行动</strong>｜四大固有局限之一：模型只能生成文本，无法查工单、读代码、发请求</li><li><strong>工具调用的作用</strong>｜把系统能力以结构化接口交给模型，模型判断何时调、传什么参</li><li><strong>企业意义</strong>｜既有系统的接口就是现成工具，封装比重写快得多</li><li><strong>执行权归属</strong>｜权限、审计、拦截都在代码层做硬控制</li></ul>
+<ol class="steps"><li><span class="step-idx">01</span><div><h4>① 模型读工具描述</h4><p>名称、功能、参数 Schema 决定模型能否选对工具</p></div></li><li><span class="step-idx">02</span><div><h4>② 模型发起调用请求</h4><p>结构化 JSON：调哪个工具、传什么参</p></div></li><li><span class="step-idx">03</span><div><h4>③ 工程代码真正执行</h4><p>权限校验、调用系统、记录日志</p></div></li><li><span class="step-idx">04</span><div><h4>④ 结果回传模型</h4><p>精简字段 + 明确错误码，交回模型继续判断</p></div></li></ol>
+<aside class="callout callout-key"><span class="callout-tag">要点</span><div><h4>循环往复</h4><p>模型拿到结果后可能继续调用下一个工具，直到任务完成或触达循环上限——这就是昨天的循环控制器。</p></div></aside>
+</section><section class="lesson" id="s3">
+  <div class="sec-head"><span class="sec-num">03</span><div>
+    <p class="kicker">知识点 5.1 · 工具描述的三条纪律</p>
+    <h2>调用准确率由工具描述质量决定</h2>
+    <p class="lead">同一个工单查询接口，两种写法，调用准确率天差地别。</p></div></div>
+  <div class="cards"><div class="card"><span class="card-num">01</span><h4>名称动词化</h4><p>用“查询工单状态”而非“工单模块”：名称是模型选择工具时的第一线索。</p></div><div class="card"><span class="card-num">02</span><h4>功能一句话说清</h4><p>写清“做什么 + 何时用”，如“按工单号查当前处理状态，用于回答用户进度追问”。</p></div><div class="card"><span class="card-num">03</span><h4>参数含示例与边界</h4><p>每个参数注明类型、取值范围与示例：orderId 字符串、8 位数字、示例“10023456”。</p></div></div>
+<div class="compare"><div class="cmp cmp-bad"><h4>差的描述</h4><ul><li>名称：workOrder</li><li>描述：工单相关操作</li><li>参数：id（无类型、无示例）</li><li>结果：该查状态时被拿去查历史，参数乱填</li><li>模型只能靠猜</li></ul></div><div class="cmp cmp-good"><h4>好的描述</h4><ul><li>名称：queryWorkOrderStatus</li><li>描述：按 8 位工单号查询当前处理状态与处理人</li><li>参数：orderId string，8 位数字，示例“10023456”</li><li>返回：status / handler / updatedAt 三个精简字段，错误码明确</li><li>模型有明确依据</li></ul></div></div>
+<aside class="callout callout-warn"><span class="callout-tag">注意</span><div><h4>先看描述，再怀疑模型</h4><p>80% 的“模型不听话”其实是描述没说清。自问：不了解这个接口的同事，仅凭这段描述能调对吗？</p></div></aside>
+</section><section class="lesson" id="s4">
+  <div class="sec-head"><span class="sec-num">04</span><div>
+    <p class="kicker">知识点 5.1 · 盘点既有系统</p>
+    <h2>查询类优先开放，写操作审慎开放</h2>
+    <p class="lead">封装之前先给能力分级：不是所有接口都适合交给模型。</p></div></div>
+  <div class="table-wrap"><table><thead><tr><th>分级</th><th>能力举例</th><th>处置原则</th></tr></thead><tbody><tr><td>优先封装</td><td>查询订单、查询工单、检索知识库、查询构建结果</td><td>只读、低风险、见效快，第一批开放</td></tr><tr><td>审慎封装</td><td>创建工单、更新配置、触发发布</td><td>保留人工确认节点，按最小权限单独授权</td></tr><tr><td>暂不封装</td><td>删除数据、权限变更、批量导出敏感数据</td><td>风险不可逆，不做工具，只留人工流程</td></tr></tbody></table></div>
+<aside class="callout callout-key"><span class="callout-tag">要点</span><div><h4>接口即工具</h4><p>既有 REST 接口稍作封装（鉴权 + 字段裁剪 + 错误码整理）就能成为工具，不需要重写后端。</p></div></aside>
+</section><section class="lesson" id="s5">
+  <div class="sec-head"><span class="sec-num">05</span><div>
+    <p class="kicker">知识点 5.1 · 返回结构与封装清单</p>
+    <h2>返回体要“模型友好”，封装完再过一遍清单</h2>
+    <p class="lead">工具结果也是 Token：返回体每多 1000 字，每轮调用都在为它付费。</p></div></div>
+  <ul class="list"><li><strong>简洁字段</strong>｜只回传决策需要的字段，10 个以内为宜，原始报文截断或摘要后回传</li><li><strong>语义化错误码</strong>｜NOT_FOUND / PERMISSION_DENIED / TIMEOUT，模型才能决定重试还是放弃</li><li><strong>避免超长回传</strong>｜先摘要、存引用，模型需要详情时再按 ID 取</li></ul>
+<ul class="checklist"><li>名称：动词化、见名知意，不与同智能体内其他工具撞名</li><li>描述：一句话说清“做什么 + 何时用”，包含不适用场景</li><li>参数：每个参数有类型、取值范围、示例，必填与可选标注清楚</li><li>返回：字段精简（≤10 个）、错误码语义化、超长内容摘要化</li><li>权限：查询类直接开放，写操作带人工确认，每个工具独立授权</li><li>审计：调用日志含调用方、时间、参数摘要、结果状态</li></ul>
+<aside class="callout callout-tip"><span class="callout-tag">提示</span><div><h4>这就是下午的工具清单标准</h4><p>工具清单按这张表写完再进评审，漏项在评审时补代价最高。</p></div></aside>
+</section><section class="lesson" id="s6">
+  <div class="sec-head"><span class="sec-num">06</span><div>
+    <p class="kicker">知识点 5.1 · 公司统一模型网关</p>
+    <h2>平台渠道型路线：默认走统一模型网关</h2>
+    <p class="lead">数据流向合规、调用留痕可审计——方案设计时默认模型调用走统一渠道。</p></div></div>
+  <div class="cards"><div class="card"><span class="card-num">01</span><h4>数据不出域</h4><p>涉敏代码与内部数据只走公司统一模型服务/模型网关，不进入任何未经批准的外部工具。</p></div><div class="card"><span class="card-num">02</span><h4>统一计费与审计</h4><p>谁、什么时间、什么场景、消耗多少 Token 全程留痕——正是成本看板的数据来源。</p></div><div class="card"><span class="card-num">03</span><h4>能力一处升级</h4><p>网关侧升级模型版本、调整路由策略，各智能体应用无需逐个改造。</p></div></div>
+<aside class="callout callout-note"><span class="callout-tag">说明</span><div><h4>一线视角</h4><p>我们是平台能力的使用者而非建设者：把精力花在工具、知识与流程上，别在渠道上重复造轮子。</p></div></aside>
+</section><section class="lesson" id="s7">
+  <div class="sec-head"><span class="sec-num">07</span><div>
+    <p class="kicker">知识点 5.2 · RAG 精要</p>
+    <h2>RAG：给模型配一本可查的参考书</h2>
+    <p class="lead">模型知识有截止日期，不知道时还会编——知识型问题必须检索增强。</p></div></div>
+  <ul class="list"><li><strong>痛点一：知识截止</strong>｜内部规范、最新政策、项目文档，模型天然不知道</li><li><strong>痛点二：幻觉</strong>｜不知道时也可能一本正经地编造，不能靠模型记忆作答</li><li><strong>RAG 的思路</strong>｜提问时先从企业知识库检索，再把“问题 + 检索到的资料”一起交给模型</li></ul>
+<ol class="flow"><li><h4>① 文档解析</h4><p>PDF / Word / 网页转纯文本，保留结构</p></li><li><h4>② 分块</h4><p>按语义切块，太大不精、太小断义</p></li><li><h4>③ 嵌入索引</h4><p>向量化入库，支持语义检索</p></li><li><h4>④ 检索重排</h4><p>召回候选，精排出最相关片段</p></li><li><h4>⑤ 生成引用</h4><p>基于片段作答，标注来源</p></li></ol>
+<aside class="callout callout-key"><span class="callout-tag">要点</span><div><h4>开卷考试</h4><p>答案必须来自提供的资料，而不是模型的记忆。排查时沿链路反向定位：先看⑤，再看④③，最后看①②。</p></div></aside>
+</section><section class="lesson" id="s8">
+  <div class="sec-head"><span class="sec-num">08</span><div>
+    <p class="kicker">知识点 5.2 · 两个评价面</p>
+    <h2>“答得不好”要拆成“找没找对”和“答没答准”</h2>
+    <p class="lead">优化前先定位侧别：检索侧问题优化检索，生成侧问题改提示词。</p></div></div>
+  <div class="table-wrap"><table><thead><tr><th>维度</th><th>检索侧：找没找对</th><th>生成侧：答没答准</th></tr></thead><tbody><tr><td>指标</td><td>召回率 / 命中率</td><td>忠实度 / 相关性</td></tr><tr><td>症状</td><td>答案遗漏要点、张冠李戴、引用无关文档</td><td>检索片段正确，但答案曲解、漏用或自己发挥</td></tr><tr><td>检查</td><td>用问题直接搜知识库，看正确文档是否在前几条</td><td>对照检索片段核对答案每一句是否有依据</td></tr><tr><td>优化</td><td>混合检索、重排、分块策略、元数据过滤</td><td>提示词约束、引用要求、拒答规则</td></tr></tbody></table></div>
+<aside class="callout callout-key"><span class="callout-tag">要点</span><div><h4>错位的优化是浪费</h4><p>先定位侧别再动手：拿生成侧的办法去修检索侧的问题，只会白花工程资源。</p></div></aside>
+</section><section class="lesson" id="s9">
+  <div class="sec-head"><span class="sec-num">09</span><div>
+    <p class="kicker">知识点 5.2 · 优化一与优化二</p>
+    <h2>混合检索 + 重排，再让过期文档自动退场</h2>
+    <p class="lead">先粗召回、再精排，是检索侧性价比最高的一步改造。</p></div></div>
+  <ol class="flow"><li><h4>① 向量检索</h4><p>懂语义：问“怎么报销”能命中“费用申请流程”，但对编号、缩写不敏感</p></li><li><h4>② 关键词检索</h4><p>懂精确：工单号“10023456”、规范编号“Q/GDW…”靠它命中</p></li><li><h4>③ 混合召回</h4><p>两路结果合并去重，召回阶段宁可多不可少</p></li><li><h4>④ 重排精排</h4><p>按相关性重新打分排序，只把前几条喂给大模型</p></li></ol>
+<aside class="callout callout-tip"><span class="callout-tag">提示</span><div><h4>不必动向量库</h4><p>先粗召回、再精排——这步改造通常不需要动向量库本身。</p></div></aside>
+<ul class="list"><li><strong>补充关键元数据</strong>｜每篇文档标注生效日期、失效日期、适用范围（部门/系统/版本）、密级</li><li><strong>检索时过滤</strong>｜已失效的制度、旧版本接口文档不参与召回</li><li><strong>冲突时取新</strong>｜同主题多版本按生效日期取最新，并在引用中标注版本</li></ul>
+<aside class="callout callout-warn"><span class="callout-tag">注意</span><div><h4>反面教材</h4><p>知识库同时收录 2023 版与 2025 版报销制度且未标效期，模型随机引用，员工按旧制度提交被退回。</p></div></aside>
+</section><section class="lesson" id="s10">
+  <div class="sec-head"><span class="sec-num">10</span><div>
+    <p class="kicker">知识点 5.2 · 拒答、引用与速查</p>
+    <h2>宁可拒答，不可编造；每条事实都能溯源</h2>
+    <p class="lead">拒答要带转接出口，引用要能点回原文——这是生产系统与 Demo 的分水岭。</p></div></div>
+  <div class="cards"><div class="card"><span class="card-num">01</span><h4>触发条件写明确</h4><p>检索无结果、最高相关度低于阈值、问题超出知识库范围时，进入拒答分支。</p></div><div class="card"><span class="card-num">02</span><h4>话术给出口</h4><p>“知识库中未找到相关规定，该问题已转人工处理，请联系对应业务部门。”</p></div><div class="card"><span class="card-num">03</span><h4>拒答也要留痕</h4><p>拒答记录进运营看板：高频拒答主题就是知识库待补充清单。</p></div></div>
+<ul class="list"><li><strong>标注来源</strong>｜要求模型标文档名 + 段落编号，如“依据《××管理办法》第 3.2 节”</li><li><strong>事实只来自资料</strong>｜提示词显式约束：每条事实必须来自提供的资料，资料没有就说没有</li><li><strong>用户可核验</strong>｜前端展示引用链接，点击跳到原文段落——信任靠机制而非感觉</li><li><strong>双重价值</strong>｜用户敢用、运营能查，出错时能分清是检索错了还是生成编了</li></ul>
+<div class="table-wrap"><table><thead><tr><th>症状</th><th>定位与处方</th></tr></thead><tbody><tr><td>答案遗漏要点、引用无关文档</td><td>检索侧：检查召回与重排，考虑混合检索</td></tr><tr><td>正确文档明明在库里却搜不到</td><td>检索侧：检查分块策略与嵌入模型，必要时关键词补召回</td></tr><tr><td>检索片段正确但答案自己发挥</td><td>生成侧：强化“仅依据资料作答”约束与引用要求</td></tr><tr><td>引用了已废止的制度 / 旧版本文档</td><td>数据侧：元数据治理，检索前过滤失效内容</td></tr><tr><td>知识库没有的问题被编造答案</td><td>生成侧：配置拒答规则与转人工出口</td></tr></tbody></table></div>
+<aside class="callout callout-key"><span class="callout-tag">要点</span><div><h4>按症状对号入座</h4><p>速查表先定侧别，再动手；置信度 + 转人工是默认动作，不是可选项。</p></div></aside>
+</section><section class="lesson" id="s11">
+  <div class="sec-head"><span class="sec-num">11</span><div>
+    <p class="kicker">知识点 5.3 · 任务规划两种模式</p>
+    <h2>ReAct 边想边做，Plan-and-Execute 先规划后执行</h2>
+    <p class="lead">按任务特征选范式，不追新、不堆料；拿不准就默认 ReAct。</p></div></div>
+  <div class="compare"><div class="cmp cmp-neutral"><h4>ReAct：边想边做</h4><ul><li>思考—行动—观察 交替进行</li><li>适合步骤不确定、需要边做边探路的任务</li><li>是工具调用智能体的默认范式</li><li>例：排查构建失败——先看日志、再定位文件、再尝试修复</li></ul></div><div class="cmp cmp-neutral"><h4>Plan-and-Execute：先规划后执行</h4><ul><li>一次性拆出完整计划再逐步执行</li><li>适合步骤多、路径可预知的任务</li><li>计划可人工确认后再执行，可控性更强</li><li>例：版本发布检查——固定十余项检查按序执行</li></ul></div></div>
+<ol class="flow"><li><h4>① 思考 Thought</h4><p>分析当前状态，决定下一步</p></li><li><h4>② 行动 Action</h4><p>调用一个工具并传参</p></li><li><h4>③ 观察 Observation</h4><p>读取工具返回结果</p></li><li><h4>④ 再思考</h4><p>继续、换路或给出答案</p></li></ol>
+<aside class="callout callout-warn"><span class="callout-tag">注意</span><div><h4>风险在循环</h4><p>可能原地打转或无限思考——必须由循环控制器设最大轮数与超时，这是昨天 Harness 的内容。</p></div></aside>
+</section><section class="lesson" id="s12">
+  <div class="sec-head"><span class="sec-num">12</span><div>
+    <p class="kicker">知识点 5.3 · 计划先行与反思的代价</p>
+    <h2>计划先行换来可确认，反思换来成本</h2>
+    <p class="lead">智能体的“聪明程度”，是用响应时间和 Token 换来的。</p></div></div>
+  <ul class="list"><li><strong>第一步：规划</strong>｜模型或人工把任务拆成有序子步骤清单，计划本身可被评审和修改</li><li><strong>第二步：执行</strong>｜按计划逐步执行，每步结果结构化记录，失败步骤可单独重试</li><li><strong>适用信号</strong>｜步骤稳定、顺序明确、容错要求高：发布检查、数据对账、批量处理</li><li><strong>为什么用它</strong>｜执行前可人工确认计划，执行中可按步骤精确定位失败点</li></ul>
+<div class="table-wrap"><table><thead><tr><th>模式</th><th>做法</th><th>代价</th><th>适用</th></tr></thead><tbody><tr><td>单轮执行</td><td>一次规划 + 顺序执行</td><td>最快、最便宜</td><td>步骤固定的任务</td></tr><tr><td>执行 + 一次自检</td><td>完成后自查一遍再交付</td><td>成本约 ×2</td><td>常规生产任务</td></tr><tr><td>执行 + 反思迭代</td><td>失败归因后重试，直至达标或上限</td><td>成本数倍增长</td><td>高精度要求的任务</td></tr></tbody></table></div>
+<aside class="callout callout-tip"><span class="callout-tag">提示</span><div><h4>取舍原则</h4><p>按场景精度要求权衡：内部工具草稿可以单轮，面向客户的输出至少要过一次自检。</p></div></aside>
+</section><section class="lesson" id="s13">
+  <div class="sec-head"><span class="sec-num">13</span><div>
+    <p class="kicker">知识点 5.3 · 多 Agent 协作</p>
+    <h2>80% 的场景不需要多 Agent</h2>
+    <p class="lead">优先单 Agent：架构简单、成本低、易调试——多 Agent 是备选项，不是默认项。</p></div></div>
+  <p class="p">单 Agent 的边界很清楚：上下文窗口够用、工具数量可控（建议 ≤10 个）、角色单一，就不需要拆分。拆成多 Agent 不会消灭复杂度，只会把复杂度从提示词转移到通信与状态管理；单 Agent 的行为链路能完整重放，多 Agent 的交互组合让问题定位难度指数上升。</p>
+<div class="cards"><div class="card"><span class="card-num">01</span><h4>任务可自然分解</h4><p>子任务相互独立、接口清晰，如写代码、测试、审查的角色分离。</p></div><div class="card"><span class="card-num">02</span><h4>需要不同专业角色</h4><p>不同子任务要不同系统提示词、工具集甚至模型，如生成与评审用不同模型交叉验证。</p></div><div class="card"><span class="card-num">03</span><h4>单 Agent 上下文超载</h4><p>工具与知识太多导致上下文臃肿、关键指令被淹没，拆分后各司其职。</p></div></div>
+<ul class="list"><li><strong>通信开销</strong>｜Agent 之间传递上下文消耗 Token，传少了信息不全，传多了成本飙升</li><li><strong>状态一致性</strong>｜各自维护状态时，任务进度与中间结果的对齐成为新问题</li><li><strong>错误传播</strong>｜上游 Agent 的错误输出被下游当作事实采用，错误沿链路放大</li><li><strong>调试复杂度</strong>｜“为什么最终结果错了”要逐跳排查，日志与追踪设施必须先行</li></ul>
+<aside class="callout callout-warn"><span class="callout-tag">注意</span><div><h4>先定级别再动手</h4><p>三个信号同时出现时再考虑拆分；自主级别越高，工程与管控成本越大。</p></div></aside>
+</section><section class="lesson" id="s14">
+  <div class="sec-head"><span class="sec-num">14</span><div>
+    <p class="kicker">知识点 5.3 · 工作流编排</p>
+    <h2>四件套的组合公式：工作流定骨架，模型在节点做决策</h2>
+    <p class="lead">能自己规划、调工具、完成任务的系统 = 四件套按 Harness 标准装配。</p></div></div>
+  <div class="table-wrap"><table><thead><tr><th>件</th><th>负责什么</th><th>在系统里怎么落</th></tr></thead><tbody><tr><td>工作流</td><td>固定步骤与分支逻辑</td><td>骨架，控制权留在工程侧</td></tr><tr><td>大模型</td><td>分类、判断、生成</td><td>只在关键节点做决策</td></tr><tr><td>工具调用</td><td>查数、写入、发通知</td><td>动作由代码执行，权限可控</td></tr><tr><td>RAG</td><td>节点需要时检索知识</td><td>答案带来源，可核验</td></tr></tbody></table></div>
+<div class="compare"><div class="cmp cmp-bad"><h4>把流程全交给模型自由发挥</h4><ul><li>看似省事，实则失控</li><li>每次执行路径不同，无法回归验证</li><li>关键步骤可能被跳过（如未校验就写入）</li><li>出错时无法定位是哪个环节</li></ul></div><div class="cmp cmp-good"><h4>工作流定骨架</h4><ul><li>结构保可靠，节点保智能</li><li>固定骨架可测试、可回归、可审计</li><li>必须执行的校验与确认被流程强制</li><li>模型只在需要的节点判断，出问题定位到节点</li></ul></div></div>
+<aside class="callout callout-key"><span class="callout-tag">要点</span><div><h4>骨架固定不等于僵化</h4><p>分支条件与节点内的判断交给模型，流程的控制权留在工程侧。</p></div></aside>
+</section>
+
+    <section class="lesson case-block" id="case">
+      <div class="sec-head"><span class="sec-num">★</span><div>
+        <p class="kicker">案例分析</p><h2>在既有工单系统上叠加智能分拣助手</h2>
+        <p class="lead">从背景到做法再到结果，重点看“哪些动作带来了变化”。</p></div></div>
+      <div class="case-grid">
+        <div class="case-col"><h4>背景</h4><p>工单系统日均数百条工单，全部人工分拣：看标题、读内容、判断类型、指派处理组，耗时且易出错。</p><p>约束是真实的：公司不允许新建独立智能体平台，只能在既有系统上改造，模型调用必须走公司统一模型网关。</p></div>
+        <div class="case-col"><h4>做法</h4><ol class="steps compact"><li><span class="step-idx">01</span><div><p>工具调用：把工单系统原有的“分类、指派、查询”接口封装为三个 Function Calling 工具，调用走统一模型网关。</p></div></li><li><span class="step-idx">02</span><div><p>RAG 知识：历史工单与处理规范建成知识库，供分类时参考相似工单的处理方式。</p></div></li><li><span class="step-idx">03</span><div><p>工作流骨架：固定流程“接收 → 分类 → 置信度判断 → 自动指派或转人工”，模型只在分类与判断两个节点工作。</p></div></li><li><span class="step-idx">04</span><div><p>护栏：低置信度一律转人工，指派动作留痕，异常类型兜底转值班组。</p></div></li><li><span class="step-idx">05</span><div><p>评测：用历史工单回测分拣准确率，达标后才灰度上线。</p></div></li></ol></div>
+      </div>
+      <div class="metrics case-metrics"><div class="metric"><strong>90%</strong><span>自动分拣准确率</span></div><div class="metric"><strong>5 分钟 → 10 秒</strong><span>单条工单分拣耗时</span></div><div class="metric"><strong>3 周</strong><span>改造周期，未新建平台</span></div></div>
+      <div class="case-lessons"><h4>关键经验</h4><ul class="list"><li>既有系统的接口就是现成工具：先盘点接口，再考虑新增开发。</li><li>工作流定骨架比让模型自由发挥更可靠：分类交给模型，流程交给代码。</li><li>置信度 + 转人工是生产可用的关键设计：敢于自动化，是因为兜底机制先行。</li></ul></div>
+    </section>
+
+    <section class="lesson lab-block" id="lab">
+      <div class="sec-head"><span class="sec-num">◎</span><div>
+        <p class="kicker">动手实操 · 30分钟</p><h2>设计一个“能自己规划、调工具、完成任务”的智能体方案</h2>
+        <p class="lead">每组产出一份可落地的智能体方案设计（含工具描述文档），优秀方案进入下午模块七直接搭建。</p></div></div>
+      <ol class="steps"><li><span class="step-idx">01</span><div><h4>① 选场景</h4><p>每组定一个真实业务场景，优先内部技术支撑类（工单、值班、知识问答、发布检查）：数据可得、边界清晰、下午能直接搭。</p></div></li><li><span class="step-idx">02</span><div><h4>② 列工具</h4><p>对照既有系统接口清单样例，挑 3–6 个能力封装为 Function Calling 工具，逐个写动词化名称、一句话描述、参数类型与示例。</p></div></li><li><span class="step-idx">03</span><div><h4>③ 定知识</h4><p>写清 RAG 知识来源、更新责任、拒答触发条件与转接出口，并说明检索失效时怎么兜底。</p></div></li><li><span class="step-idx">04</span><div><h4>④ 画骨架</h4><p>画出固定流程，含置信度判断、转人工、人工确认三类节点中的至少两类，标注模型只在哪些节点工作。</p></div></li><li><span class="step-idx">05</span><div><h4>⑤ 点评</h4><p>按交付标准自检后上台讲两分钟，讲师点评并选出下午模块七直接搭建的方案。</p></div></li></ol>
+      <div class="lab-meta">
+        <div><h4>交付物</h4><ul class="checklist"><li>《智能体方案设计》一页（场景、工具清单、知识库、工作流骨架、护栏五栏）</li><li>工具描述文档：每个工具的名称、描述、参数类型与示例、返回字段与错误码</li><li>知识库说明：来源、更新责任、拒答触发条件与人工转接出口</li></ul></div>
+        <div><h4>验收要点</h4><ul class="list"><li>工具清单每个工具都有动词化名称、一句话描述、参数类型与示例</li><li>知识库说明含来源、更新责任、拒答触发条件与转接出口</li><li>工作流骨架含置信度判断、转人工、人工确认中至少两类节点</li><li>模型只在分类与判断节点工作，流程控制权留在工程侧</li><li>写操作带人工确认、指派类动作留痕，方案可审计</li></ul></div>
+      </div>
+    </section>
+
+    <section class="lesson takeaways" id="takeaways">
+      <p class="kicker">本模块要点</p>
+      <h2>带走这 6 条</h2>
+      <ol class="take-list"><li>模型只决策不执行：权限、审计、拦截都在工程侧做硬控制。</li><li>工具描述决定调用准确率：名称动词化、描述写清何时用、参数带示例。</li><li>查询类先封装、写操作带人工确认——既有接口就是现成工具。</li><li>RAG 优化前先分侧：检索侧改召回与重排，生成侧改约束与拒答。</li><li>默认单 Agent + ReAct + 工作流骨架，多 Agent 与反思都要先看清账单。</li><li>可靠性来自结构：骨架固定，模型只在关键节点做判断。</li></ol>
+    </section>
+
+    <section class="lesson" id="cheatsheet">
+      <div class="sec-head"><span class="sec-num">▤</span><div>
+        <p class="kicker">一页速查</p><h2>贴在工位上的那一页</h2>
+        <p class="lead">回顾时只看这一块，就够用了。</p></div></div>
+      <div class="cheat-grid"><div class="cheat"><h4>工具描述三查</h4><ul><li>名称动词化，见名知意，同智能体内不撞名</li><li>描述写清“做什么 + 何时用 + 不适用场景”</li><li>参数有类型、取值范围、示例，必填可选分明</li><li>返回字段 ≤10 个，错误码语义化，超长先摘要</li><li>写操作带人工确认，调用日志留痕</li></ul></div><div class="cheat"><h4>RAG 症状速查</h4><ul><li>答案遗漏要点、引用无关文档 → 检索侧：召回与重排</li><li>正确文档在库里却搜不到 → 检索侧：分块与嵌入模型</li><li>片段正确但答案自由发挥 → 生成侧：仅依据资料作答</li><li>引用已废止制度 → 数据侧：元数据过滤失效内容</li><li>知识库外的问题被编造 → 生成侧：拒答 + 转人工</li></ul></div><div class="cheat"><h4>规划与协作取舍</h4><ul><li>默认 ReAct；步骤固定且需人工确认计划时用 Plan-and-Execute</li><li>反思一次成本约 ×2，迭代数倍增长，按精度要求选</li><li>80% 场景单 Agent 够用，工具建议 ≤10 个</li><li>三个信号同时出现才拆多 Agent</li><li>工作流定骨架，模型只在节点内做判断</li></ul></div></div>
+      <p class="cheat-more"><a href="resources.html">查看全部速查表与模板 <span aria-hidden="true">→</span></a></p>
+    </section>
+
+    <nav class="pager-row" aria-label="模块导航"><a class="pager prev" href="module-4.html"><span>上一模块</span><strong>模块四　深度问题与Harness工程</strong></a><a class="pager next" href="module-6.html"><span>下一模块</span><strong>模块六　提示词工程实战</strong></a></nav>
+  </article>
+</div>
+
+</main><footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <span class="brand-mark">AI</span>
+      <p><strong>AI辅助研发提效与智能体应用实战</strong><br>国网电商科技有限公司 · 一线技术人员培训</p>
+    </div>
+    <div class="footer-col">
+      <h5>课程</h5>
+      <a href="syllabus.html">课程大纲</a><a href="labs.html">实操工坊</a>
+      <a href="cases.html">案例库</a><a href="quiz.html">自测闯关</a>
+    </div>
+    <div class="footer-col">
+      <h5>八个模块</h5>
+      <a href="module-1.html">D1 · AI研发提效全景</a><a href="module-2.html">D1 · AI编码进阶</a><a href="module-3.html">D1 · 团队规范与安全红线</a><a href="module-4.html">D1 · 深度问题与Harness工程</a><a href="module-5.html">D2 · 智能体应用构建</a><a href="module-6.html">D2 · 提示词工程实战</a><a href="module-7.html">D2 · 综合实战</a><a href="module-8.html">D2 · 保密前提下的AI办公实战</a>
+    </div>
+    <div class="footer-col">
+      <h5>资料</h5>
+      <a href="resources.html">速查表与模板</a><a href="glossary.html">术语表</a>
+      <a href="about.html">讲师与课程说明</a><a href="search.html">站内检索</a>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <span>内容整理自两天课程课件（共 193 页）· 内部培训使用</span>
+    <span>关俊利 · 2天 · 12小时</span>
+  </div>
+</footer>
+<button class="to-top" type="button" data-to-top aria-label="回到顶部">↑</button>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

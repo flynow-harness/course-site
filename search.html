@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>站内检索 · AI辅助研发提效与智能体应用实战</title>
+<meta name="description" content="检索课程全部知识点、速查表与术语。">
+<meta property="og:title" content="站内检索 · AI辅助研发提效与智能体应用实战">
+<meta property="og:description" content="检索课程全部知识点、速查表与术语。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E5B43'/%3E%3Ctext x='16' y='22' font-family='Helvetica,Arial' font-size='14' font-weight='700' fill='%23FBFAF7' text-anchor='middle'%3EAI%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="page-search">
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="课程首页">
+      <span class="brand-mark">AI</span>
+      <span class="brand-text"><strong>AI辅助研发提效</strong><em>课程教学网站</em></span>
+    </a>
+    <nav class="nav" id="site-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="syllabus.html">课程大纲</a>
+      <div class="nav-drop" data-drop>
+        <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="mod-menu">
+          八模块<span class="caret" aria-hidden="true"></span>
+        </button>
+        <div class="nav-menu" id="mod-menu"><a class="nav-menu-item" href="module-1.html"><span class="mm-day">D1</span><span class="mm-body"><strong>模块一　AI研发提效全景</strong><em>09:10–10:35 · 85分钟</em></span></a><a class="nav-menu-item" href="module-2.html"><span class="mm-day">D1</span><span class="mm-body"><strong>模块二　AI编码进阶</strong><em>10:45–12:00 · 75分钟</em></span></a><a class="nav-menu-item" href="module-3.html"><span class="mm-day">D1</span><span class="mm-body"><strong>模块三　团队规范与安全红线</strong><em>14:40–15:55 · 75分钟</em></span></a><a class="nav-menu-item" href="module-4.html"><span class="mm-day">D1</span><span class="mm-body"><strong>模块四　深度问题与Harness工程</strong><em>16:05–17:30 · 85分钟</em></span></a><a class="nav-menu-item" href="module-5.html"><span class="mm-day">D2</span><span class="mm-body"><strong>模块五　智能体应用构建</strong><em>09:10–10:35 · 85分钟</em></span></a><a class="nav-menu-item" href="module-6.html"><span class="mm-day">D2</span><span class="mm-body"><strong>模块六　提示词工程实战</strong><em>10:45–12:00 · 75分钟</em></span></a><a class="nav-menu-item" href="module-7.html"><span class="mm-day">D2</span><span class="mm-body"><strong>模块七　综合实战</strong><em>14:30–15:55 · 85分钟</em></span></a><a class="nav-menu-item" href="module-8.html"><span class="mm-day">D2</span><span class="mm-body"><strong>模块八　保密前提下的AI办公实战</strong><em>16:05–17:30 · 85分钟</em></span></a></div>
+      </div>
+      <a href="labs.html">实操工坊</a>
+      <a href="cases.html">案例库</a>
+      <a href="resources.html">速查资源</a>
+      <a href="glossary.html">术语表</a>
+      <a href="quiz.html">自测</a>
+    </nav>
+    <div class="header-side">
+      <a class="progress-pill" href="syllabus.html" data-progress hidden aria-label="学习进度">
+        <span data-progress-num>0</span><em>/8</em>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="面包屑"><a href="index.html">首页</a><span>/</span><span>站内检索</span></nav>
+    <p class="eyebrow">Search</p>
+    <h1>站内检索</h1>
+    <p class="page-lead">输入关键词，搜索全部知识点、速查表与术语。例如“护栏”“工具描述”“脱敏”“评测”。</p>
+    <div class="search-box">
+      <label class="sr-only" for="q">搜索课程内容</label>
+      <input id="q" type="search" placeholder="输入关键词…" autocomplete="off" autofocus>
+      <span class="search-hint" data-search-hint>共 0 条内容</span>
+    </div>
+    <div class="search-suggest"><span>试试：</span>
+      <button type="button" data-suggest="工具描述">工具描述</button>
+      <button type="button" data-suggest="护栏">护栏</button>
+      <button type="button" data-suggest="RAG">RAG</button>
+      <button type="button" data-suggest="脱敏">脱敏</button>
+      <button type="button" data-suggest="评测">评测</button>
+    </div>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap"><div class="search-results" data-results></div></div>
+</section>
+<script src="assets/js/search-index.js" defer></script>
+
+</main><footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <span class="brand-mark">AI</span>
+      <p><strong>AI辅助研发提效与智能体应用实战</strong><br>国网电商科技有限公司 · 一线技术人员培训</p>
+    </div>
+    <div class="footer-col">
+      <h5>课程</h5>
+      <a href="syllabus.html">课程大纲</a><a href="labs.html">实操工坊</a>
+      <a href="cases.html">案例库</a><a href="quiz.html">自测闯关</a>
+    </div>
+    <div class="footer-col">
+      <h5>八个模块</h5>
+      <a href="module-1.html">D1 · AI研发提效全景</a><a href="module-2.html">D1 · AI编码进阶</a><a href="module-3.html">D1 · 团队规范与安全红线</a><a href="module-4.html">D1 · 深度问题与Harness工程</a><a href="module-5.html">D2 · 智能体应用构建</a><a href="module-6.html">D2 · 提示词工程实战</a><a href="module-7.html">D2 · 综合实战</a><a href="module-8.html">D2 · 保密前提下的AI办公实战</a>
+    </div>
+    <div class="footer-col">
+      <h5>资料</h5>
+      <a href="resources.html">速查表与模板</a><a href="glossary.html">术语表</a>
+      <a href="about.html">讲师与课程说明</a><a href="search.html">站内检索</a>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <span>内容整理自两天课程课件（共 193 页）· 内部培训使用</span>
+    <span>关俊利 · 2天 · 12小时</span>
+  </div>
+</footer>
+<button class="to-top" type="button" data-to-top aria-label="回到顶部">↑</button>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

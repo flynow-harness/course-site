@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>模块二 AI编码进阶 · AI辅助研发提效与智能体应用实战</title>
+<meta name="description" content="模块二：全栈借力、MCP工具链与自动化单元测试。让学员把 AI 从“写一个函数”用到“跨栈交付、接入内部工具、生成测试”三件事上，并能分辨哪些环节必须由人把守。">
+<meta property="og:title" content="模块二 AI编码进阶 · AI辅助研发提效与智能体应用实战">
+<meta property="og:description" content="模块二：全栈借力、MCP工具链与自动化单元测试。让学员把 AI 从“写一个函数”用到“跨栈交付、接入内部工具、生成测试”三件事上，并能分辨哪些环节必须由人把守。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E5B43'/%3E%3Ctext x='16' y='22' font-family='Helvetica,Arial' font-size='14' font-weight='700' fill='%23FBFAF7' text-anchor='middle'%3EAI%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="page-module">
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="课程首页">
+      <span class="brand-mark">AI</span>
+      <span class="brand-text"><strong>AI辅助研发提效</strong><em>课程教学网站</em></span>
+    </a>
+    <nav class="nav" id="site-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="syllabus.html">课程大纲</a>
+      <div class="nav-drop" data-drop>
+        <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="mod-menu">
+          八模块<span class="caret" aria-hidden="true"></span>
+        </button>
+        <div class="nav-menu" id="mod-menu"><a class="nav-menu-item" href="module-1.html"><span class="mm-day">D1</span><span class="mm-body"><strong>模块一　AI研发提效全景</strong><em>09:10–10:35 · 85分钟</em></span></a><a class="nav-menu-item is-current" href="module-2.html"><span class="mm-day">D1</span><span class="mm-body"><strong>模块二　AI编码进阶</strong><em>10:45–12:00 · 75分钟</em></span></a><a class="nav-menu-item" href="module-3.html"><span class="mm-day">D1</span><span class="mm-body"><strong>模块三　团队规范与安全红线</strong><em>14:40–15:55 · 75分钟</em></span></a><a class="nav-menu-item" href="module-4.html"><span class="mm-day">D1</span><span class="mm-body"><strong>模块四　深度问题与Harness工程</strong><em>16:05–17:30 · 85分钟</em></span></a><a class="nav-menu-item" href="module-5.html"><span class="mm-day">D2</span><span class="mm-body"><strong>模块五　智能体应用构建</strong><em>09:10–10:35 · 85分钟</em></span></a><a class="nav-menu-item" href="module-6.html"><span class="mm-day">D2</span><span class="mm-body"><strong>模块六　提示词工程实战</strong><em>10:45–12:00 · 75分钟</em></span></a><a class="nav-menu-item" href="module-7.html"><span class="mm-day">D2</span><span class="mm-body"><strong>模块七　综合实战</strong><em>14:30–15:55 · 85分钟</em></span></a><a class="nav-menu-item" href="module-8.html"><span class="mm-day">D2</span><span class="mm-body"><strong>模块八　保密前提下的AI办公实战</strong><em>16:05–17:30 · 85分钟</em></span></a></div>
+      </div>
+      <a href="labs.html">实操工坊</a>
+      <a href="cases.html">案例库</a>
+      <a href="resources.html">速查资源</a>
+      <a href="glossary.html">术语表</a>
+      <a href="quiz.html">自测</a>
+    </nav>
+    <div class="header-side">
+      <a class="progress-pill" href="syllabus.html" data-progress hidden aria-label="学习进度">
+        <span data-progress-num>0</span><em>/8</em>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<nav class="crumbs wrap" aria-label="面包屑">
+  <a href="index.html">首页</a><span>/</span><a href="syllabus.html">课程大纲</a>
+  <span>/</span><span>模块二</span>
+</nav>
+
+<header class="mod-hero" data-day="1">
+  <div class="wrap">
+    <div class="mod-hero-top">
+      <p class="eyebrow">第一天 · 10:45–12:00 · 75分钟</p>
+      <h1><span class="mh-no">模块二</span>AI编码进阶</h1>
+      <p class="mod-sub">全栈借力、MCP工具链与自动化单元测试</p>
+    </div>
+    <div class="mod-goal">
+      <p class="side-label">本模块目标</p>
+      <p class="goal-text">让学员把 AI 从“写一个函数”用到“跨栈交付、接入内部工具、生成测试”三件事上，并能分辨哪些环节必须由人把守。</p>
+      <ul class="outcome-list"><li>说清自己岗位上“借 AI 跨栈”的第一步路径</li><li>用《MCP 场景设计卡》列出 2 个最值得 MCP 化的内部工具能力</li><li>按“分支分析→用例清单→测试代码”三步，驱动 AI 产出一组跑通的单元测试</li><li>能用四象限判断一组测试是否达到可交付标准</li></ul>
+    </div>
+  </div>
+</header>
+
+<div class="wrap mod-layout">
+  <aside class="mod-side" aria-label="本模块目录">
+    <details class="side-details" open>
+      <summary class="side-label">本模块目录</summary>
+      <ol class="side-toc"><li><a href="#s1"><span>01</span>三件事：借 AI 跨栈、让 AI 连上内部工具、让 AI 写测试</a></li><li><a href="#s2"><span>02</span>跨栈的三道障碍，恰好都是 AI 的长项</a></li><li><a href="#s3"><span>03</span>前端借 AI 做后端：四步典型路径</a></li><li><a href="#s4"><span>04</span>后端借 AI 做前端：AI 出初稿，人工调细节</a></li><li><a href="#s5"><span>05</span>AI 是翻译器，也是加速器</a></li><li><a href="#s6"><span>06</span>MCP 是什么：一次封装，处处可用</a></li><li><a href="#s7"><span>07</span>研发工具链的四个典型接入场景</a></li><li><a href="#s8"><span>08</span>四个场景各省掉哪一步人工</a></li><li><a href="#s9"><span>09</span>两条铁律：读写分离、权限最小化</a></li><li><a href="#s10"><span>10</span>先分析，再清单，后代码</a></li><li><a href="#s11"><span>11</span>用例覆盖四象限：检查一组测试先数格子</a></li><li><a href="#s12"><span>12</span>覆盖率补齐：对着报告补，分批消化测试债</a></li><li><a href="#s13"><span>13</span>一个 Agent 写，一个 Agent 测</a></li><li><a href="#case"><span>★</span>案例：某团队用 AI 补齐遗留系统测试债的实践</a></li><li><a href="#lab"><span>◎</span>实操：MCP 场景设计 + AI 生成单元测试</a></li><li><a href="#takeaways"><span>✓</span>本模块要点</a></li><li><a href="#cheatsheet"><span>▤</span>一页速查</a></li></ol>
+    </details>
+    <div class="side-actions">
+      <button class="btn btn-small btn-ghost" type="button" data-complete="2" data-complete-label="标记已学完">标记已学完</button>
+      <a class="btn btn-small btn-ghost" href="quiz.html?m=2">本模块自测</a>
+    </div>
+  </aside>
+
+  <article class="mod-body">
+    <section class="map-block">
+      <div class="sec-head"><span class="sec-num">◎</span><div>
+        <p class="kicker">学习地图</p><h2>本模块的三个抓手</h2>
+        <p class="lead">先看全景，再逐节深入——每一节都能独立复习。</p></div></div>
+      <div class="map-grid"><div class="map-card"><span>2.1</span><h4>全栈借力</h4><p>前端借 AI 做后端、后端借 AI 做前端，跨栈门槛由 AI 补齐、边界由人把守</p></div><div class="map-card"><span>2.2</span><h4>MCP 工具链</h4><p>把内部系统能力封装为标准服务，AI 能自己查需求、读代码、看文档、查构建</p></div><div class="map-card"><span>2.3</span><h4>自动化单测</h4><p>先分析分支边界，再生成用例与测试代码，写测分离防同源盲点</p></div></div>
+    </section>
+    <section class="lesson" id="s1">
+  <div class="sec-head"><span class="sec-num">01</span><div>
+    <p class="kicker">模块二 · 学习地图</p>
+    <h2>三件事：借 AI 跨栈、让 AI 连上内部工具、让 AI 写测试</h2>
+    <p class="lead">三个 25 分钟的知识点，各自对应一项本周就能在迭代里试的能力。</p></div></div>
+  <div class="cards"><div class="card"><span class="card-num">01</span><h4>全栈借力</h4><p>前端借 AI 做后端、后端借 AI 做前端；跨栈门槛由 AI 补齐，边界由人把守。</p></div><div class="card"><span class="card-num">02</span><h4>MCP 工具链</h4><p>内部系统能力封装为标准服务，AI 能查需求、读代码、看文档、查构建。</p></div><div class="card"><span class="card-num">03</span><h4>自动化单测</h4><p>先分析分支边界，再生成用例与测试代码；写测分离、交叉验证防同源盲点。</p></div></div>
+<ul class="checklist"><li>能说出自己岗位上“借 AI 跨栈”的第一步路径</li><li>能用《MCP 场景设计卡》列出 2 个最值得 MCP 化的内部工具能力</li><li>能按“分支分析→用例清单→测试代码”三步，驱动 AI 写出一组跑通的单元测试</li></ul>
+</section><section class="lesson" id="s2">
+  <div class="sec-head"><span class="sec-num">02</span><div>
+    <p class="kicker">知识点 2.1 · 全栈借力</p>
+    <h2>跨栈的三道障碍，恰好都是 AI 的长项</h2>
+    <p class="lead">语法、框架、踩坑经验可以借 AI 补，判断不能。</p></div></div>
+  <div class="table-wrap"><table><thead><tr><th>跨栈障碍</th><th>AI 补什么</th></tr></thead><tbody><tr><td>语法不熟</td><td>主流语言与框架的语法细节，可以现问现用</td></tr><tr><td>框架不熟</td><td>框架的惯用法、配置方式、关键机制，随问随答</td></tr><tr><td>踩坑经验少</td><td>把场景描述清楚，就能拿到常见坑与标准做法</td></tr></tbody></table></div>
+<p class="p">工程师的核心价值在迁移：从“记忆语法细节”转向业务理解、方案判断、结果把关。语法可以外包给 AI，但“这个方案对不对、这个结果能不能上线”的判断不能外包。</p>
+<aside class="callout callout-warn"><span class="callout-tag">注意</span><div><h4>门槛降低 ≠ 标准降低</h4><p>跨栈产出的代码，审查标准与本栈代码完全一致。</p></div></aside>
+</section><section class="lesson" id="s3">
+  <div class="sec-head"><span class="sec-num">03</span><div>
+    <p class="kicker">知识点 2.1 · 全栈借力</p>
+    <h2>前端借 AI 做后端：四步典型路径</h2>
+    <p class="lead">先约定接口，再生成骨架、补数据层、理解机制。</p></div></div>
+  <ol class="steps"><li><span class="step-idx">01</span><div><h4>① 接口设计</h4><p>先约定入参、出参、错误码，接口定清楚再动手。</p></div></li><li><span class="step-idx">02</span><div><h4>② 生成骨架</h4><p>让 AI 生成 Controller / Service 骨架，先有结构再填逻辑。</p></div></li><li><span class="step-idx">03</span><div><h4>③ 数据层</h4><p>生成 SQL 与实体映射，字段与表结构逐个对齐。</p></div></li><li><span class="step-idx">04</span><div><h4>④ 理解机制</h4><p>让 AI 解释陌生框架的关键机制，别停在“能跑”。</p></div></li></ol>
+<aside class="callout callout-key"><span class="callout-tag">要点</span><div><h4>三类代码必须人工复核</h4><p>事务、并发、安全，AI 写完也要逐行核对。</p></div></aside>
+<ul class="checklist"><li>事务代码｜边界、回滚、隔离级别，AI 生成后逐行核对</li><li>并发代码｜锁、竞态、幂等，不因 AI 生成而降低审查标准</li><li>安全类代码｜鉴权、校验、加解密，必须人工复核</li></ul>
+</section><section class="lesson" id="s4">
+  <div class="sec-head"><span class="sec-num">04</span><div>
+    <p class="kicker">知识点 2.1 · 全栈借力</p>
+    <h2>后端借 AI 做前端：AI 出初稿，人工调细节</h2>
+    <p class="lead">AI 搭 60 分的基础结构，动效与兼容细节由人打磨。</p></div></div>
+  <ol class="flow"><li><h4>① 页面描述</h4><p>用自然语言描述页面结构与交互。</p></li><li><h4>② 生成组件</h4><p>AI 生成组件代码初稿。</p></li><li><h4>③ 联调接口</h4><p>接上真实接口，处理数据映射。</p></li><li><h4>④ 样式微调</h4><p>细节与体验由人工打磨。</p></li></ol>
+<aside class="callout callout-tip"><span class="callout-tag">提示</span><div><h4>不要在初稿质量上和 AI 反复拉扯</h4><p>初稿只求结构对，动效、边界态、兼容细节本来就是人的活。</p></div></aside>
+<blockquote class="quote"><p>你手头有没有一个“因为不会另一端而排队等排期”的小需求？它就是全栈借力的第一个练习对象。</p><cite>课件自测</cite></blockquote>
+</section><section class="lesson" id="s5">
+  <div class="sec-head"><span class="sec-num">05</span><div>
+    <p class="kicker">知识点 2.1 · 协作模式</p>
+    <h2>AI 是翻译器，也是加速器</h2>
+    <p class="lead">分界线是业务深度，不是技术栈。</p></div></div>
+  <div class="compare"><div class="cmp cmp-neutral"><h4>大需求：仍按专业分工</h4><ul><li>复杂需求的专业深度依然重要</li><li>AI 负责翻译跨栈知识、加速样板产出</li><li>专业判断留在各端工程师手里</li></ul></div><div class="cmp cmp-neutral"><h4>小需求：全栈独立闭环</h4><ul><li>一个工程师借 AI 独立完成前后端小需求</li><li>减少跨端等待与沟通成本</li><li>排期更灵活，迭代更碎也能接</li></ul></div></div>
+<ul class="list"><li><strong>划练习场</strong>｜在迭代里单列“全栈闭环小需求”清单，作为低风险练习</li><li><strong>同样评审</strong>｜跨栈产出走同样的评审流程，评审人按端指定</li><li><strong>沉淀样例</strong>｜建本组“跨栈提示词样例库”，越用越顺手</li></ul>
+</section><section class="lesson" id="s6">
+  <div class="sec-head"><span class="sec-num">06</span><div>
+    <p class="kicker">知识点 2.2 · MCP 工具链</p>
+    <h2>MCP 是什么：一次封装，处处可用</h2>
+    <p class="lead">把内部系统能力封装成标准服务，AI 通过统一协议调用。</p></div></div>
+  <div class="cards"><div class="card"><span class="card-num">01</span><h4>能力封装成工具</h4><p>需求平台、代码仓库、接口文档、CI/CD 的能力被封成一个个工具，AI 像调函数一样调用。</p></div><div class="card"><span class="card-num">02</span><h4>封装一次，处处可用</h4><p>所有支持 MCP 的 AI 助手都能用，不必为每个工具单独做对接。</p></div></div>
+<aside class="callout callout-note"><span class="callout-tag">说明</span><div><h4>类比</h4><p>MCP 之于 AI 助手，相当于 USB 之于电脑——统一接口，外设即插即用。</p></div></aside>
+<p class="p">AI 不再只会聊天，而能直接查需求、读代码、看接口文档、查构建结果——从“顾问”变成“能动手查资料的同事”。</p>
+</section><section class="lesson" id="s7">
+  <div class="sec-head"><span class="sec-num">07</span><div>
+    <p class="kicker">知识点 2.2 · MCP 工具链</p>
+    <h2>研发工具链的四个典型接入场景</h2>
+    <p class="lead">需求、代码、接口文档、CI/CD，正好是每天翻来覆去的四件事。</p></div></div>
+  <ol class="flow"><li><h4>① 需求管理</h4><p>AI 直接读取需求单与验收标准，生成开发任务拆解。</p></li><li><h4>② 代码仓库</h4><p>AI 检索相关代码、理解调用链、辅助 Code Review。</p></li><li><h4>③ 接口文档</h4><p>AI 查询接口定义，自动生成调用代码与 Mock 数据。</p></li><li><h4>④ CI / CD</h4><p>AI 查询构建失败日志，定位失败原因并给出修复建议。</p></li></ol>
+<aside class="callout callout-key"><span class="callout-tag">要点</span><div><h4>选择标准</h4><p>优先接入“查询类、高频、读多写少”的系统能力——见效快、风险低。</p></div></aside>
+</section><section class="lesson" id="s8">
+  <div class="sec-head"><span class="sec-num">08</span><div>
+    <p class="kicker">知识点 2.2 · MCP 工具链</p>
+    <h2>四个场景各省掉哪一步人工</h2>
+    <p class="lead">省掉的不是判断，是每一轮复制粘贴。</p></div></div>
+  <div class="table-wrap"><table><thead><tr><th>场景</th><th>接入前（人工做）</th><th>接入后（AI 做）</th></tr></thead><tbody><tr><td>需求管理</td><td>翻需求平台、复制需求描述、手动拆任务</td><td>读需求单与验收标准，生成任务拆解</td></tr><tr><td>代码仓库</td><td>全局搜索、逐文件追调用链</td><td>检索相关代码、理解调用链、辅助 Review</td></tr><tr><td>接口文档</td><td>查文档、抄字段、手写调用与 Mock</td><td>查接口定义，生成调用代码与 Mock 数据</td></tr><tr><td>CI / CD</td><td>翻构建日志、逐行定位失败原因</td><td>读失败日志，定位原因并给出修复建议</td></tr></tbody></table></div>
+<p class="p"><strong>共同模式</strong>：把“人找信息喂给 AI”变成“AI 自己取信息”——省掉的是每一轮复制粘贴，不是人的判断。</p>
+</section><section class="lesson" id="s9">
+  <div class="sec-head"><span class="sec-num">09</span><div>
+    <p class="kicker">知识点 2.2 · 接入治理</p>
+    <h2>两条铁律：读写分离、权限最小化</h2>
+    <p class="lead">AI 可以“看”和“建议”，落笔的最后一下由人来做。</p></div></div>
+  <div class="cards"><div class="card"><span class="card-num">01</span><h4>读写分离</h4><p>查询类工具优先开放；写操作（提交、发布）必须人工确认。</p></div><div class="card"><span class="card-num">02</span><h4>权限最小化</h4><p>每个 MCP 服务独立授权，只开完成任务必需的最小能力集；调用全程留痕、可审计。</p></div></div>
+<ul class="checklist"><li>这个能力是读还是写？——写操作默认加人工确认位</li><li>最小可用权限是什么？——按任务授权，不按系统整体授权</li><li>调用记录能不能查？——不能留痕的能力不上线</li></ul>
+</section><section class="lesson" id="s10">
+  <div class="sec-head"><span class="sec-num">10</span><div>
+    <p class="kicker">知识点 2.3 · 自动化单元测试</p>
+    <h2>先分析，再清单，后代码</h2>
+    <p class="lead">评审前置是最便宜的把关。</p></div></div>
+  <ol class="steps"><li><span class="step-idx">01</span><div><h4>① 分析</h4><p>让 AI 分析被测函数的分支与边界。</p></div></li><li><span class="step-idx">02</span><div><h4>② 清单</h4><p>生成用例清单，人工评审确认覆盖范围。</p></div></li><li><span class="step-idx">03</span><div><h4>③ 代码</h4><p>按确认后的清单生成测试代码。</p></div></li></ol>
+<div class="compare"><div class="cmp cmp-bad"><h4>直接说“帮我写测试”</h4><ul><li>AI 不知道你关心哪些边界</li><li>容易写出一堆“看起来在测”的无效用例</li></ul></div><div class="cmp cmp-good"><h4>先出清单，评审后再生成</h4><ul><li>覆盖什么、不覆盖什么一目了然</li><li>评审成本极低，质量比一句话生成高得多</li></ul></div></div>
+</section><section class="lesson" id="s11">
+  <div class="sec-head"><span class="sec-num">11</span><div>
+    <p class="kicker">知识点 2.3 · 自动化单元测试</p>
+    <h2>用例覆盖四象限：检查一组测试先数格子</h2>
+    <p class="lead">一组测试好不好，先看四个格子里有没有用例。</p></div></div>
+  <div class="cards"><div class="card"><span class="card-num">01</span><h4>正常路径</h4><p>输入合法、流程走通：主功能是否按预期工作。</p></div><div class="card"><span class="card-num">02</span><h4>边界值</h4><p>最大/最小/空值/临界点：Bug 最爱躲在这里。</p></div><div class="card"><span class="card-num">03</span><h4>异常输入</h4><p>错误类型、非法格式：系统是否优雅失败。</p></div><div class="card"><span class="card-num">04</span><h4>并发 / 事务</h4><p>多线程、并发写、事务回滚：最难也最易漏。</p></div></div>
+<aside class="callout callout-key"><span class="callout-tag">要点</span><div><h4>用例评审口诀</h4><p>四个格子都有用例，才算“能交付”的一组测试。</p></div></aside>
+</section><section class="lesson" id="s12">
+  <div class="sec-head"><span class="sec-num">12</span><div>
+    <p class="kicker">知识点 2.3 · 自动化单元测试</p>
+    <h2>覆盖率补齐：对着报告补，分批消化测试债</h2>
+    <p class="lead">覆盖率是体检指标，不是目标本身。</p></div></div>
+  <div class="compare"><div class="cmp cmp-neutral"><h4>增量代码：定向补</h4><ul><li>让 AI 对照覆盖率报告找出未覆盖分支</li><li>按“分支描述 → 用例”定向补充</li><li>不为凑数字而凑用例</li></ul></div><div class="cmp cmp-neutral"><h4>存量老代码：分批清</h4><ul><li>按模块分批，每次只清一个模块</li><li>改动频繁、缺陷高发的模块先补</li><li>补测代码同样走评审后合入</li></ul></div></div>
+<aside class="callout callout-warn"><span class="callout-tag">注意</span><div><h4>度量提醒</h4><p>覆盖率是“体检指标”不是“目标本身”——用它找盲区，别用它刷成绩。</p></div></aside>
+</section><section class="lesson" id="s13">
+  <div class="sec-head"><span class="sec-num">13</span><div>
+    <p class="kicker">知识点 2.3 · 写测协作</p>
+    <h2>一个 Agent 写，一个 Agent 测</h2>
+    <p class="lead">生成与评审用不同模型，切断“同源盲点”。</p></div></div>
+  <ol class="flow"><li><h4>① 编码 Agent</h4><p>产出实现代码。</p></li><li><h4>② 测试 Agent（不同模型）</h4><p>独立产出用例与审查意见。</p></li><li><h4>③ 交叉验证</h4><p>两个模型不共用，同一个理解偏差不会两边同时出现。</p></li></ol>
+<ul class="list"><li><strong>同源盲点</strong>｜生成代码的模型与生成测试的模型分开，避免自己评自己</li><li><strong>自评加抽检</strong>｜AI 先对测试有效性自评（重点查“恒真断言”），人工再抽查关键用例</li><li><strong>角色不兼任</strong>｜不让一个模型既当运动员又当裁判员，质量标准在模块三系统化</li></ul>
+</section>
+
+    <section class="lesson case-block" id="case">
+      <div class="sec-head"><span class="sec-num">★</span><div>
+        <p class="kicker">案例分析 · 案例二</p><h2>某团队用 AI 补齐遗留系统测试债的实践</h2>
+        <p class="lead">从背景到做法再到结果，重点看“哪些动作带来了变化”。</p></div></div>
+      <div class="case-grid">
+        <div class="case-col"><h4>背景</h4><p>某团队接手一套核心遗留系统，单元测试覆盖率不足 20%，无人敢动代码，每次变更如履薄冰。</p><p>教学案例（行业实践改编），重点看“怎么把补测做成可持续的流程”。</p></div>
+        <div class="case-col"><h4>做法</h4><ol class="steps compact"><li><span class="step-idx">01</span><div><p>立专项：按模块拆任务，让 AI 分析代码分支并生成用例清单</p></div></li><li><span class="step-idx">02</span><div><p>清单先审：工程师确认覆盖范围后，AI 再生成测试代码</p></div></li><li><span class="step-idx">03</span><div><p>交叉验证：生成与评审使用不同模型，互查盲点</p></div></li><li><span class="step-idx">04</span><div><p>看板跟踪：每周盯覆盖率看板，让补债可视化、可持续</p></div></li></ol></div>
+      </div>
+      <div class="metrics case-metrics"><div class="metric"><strong>20%→65%</strong><span>核心模块测试覆盖率</span></div><div class="metric"><strong>−50%</strong><span>改造类需求的回归缺陷</span></div><div class="metric"><strong>敢动了</strong><span>团队敢于对老系统正常迭代</span></div></div>
+      <div class="case-lessons"><h4>关键经验</h4><ul class="list"><li>用例清单先评审再生成代码，避免“测试数量虚高”</li><li>交叉验证能发现单一模型的系统性盲点，生成与评审用不同模型</li><li>覆盖率看板让补债过程可视化、可持续，而不是一次性突击</li></ul></div>
+    </section>
+
+    <section class="lesson lab-block" id="lab">
+      <div class="sec-head"><span class="sec-num">◎</span><div>
+        <p class="kicker">动手实操 · 模块二 · 30分钟</p><h2>MCP 场景设计 + AI 生成单元测试</h2>
+        <p class="lead">用一张设计卡选出 2 个最值得 MCP 化的内部能力，并跑通一组由 AI 生成的单元测试。</p></div></div>
+      <ol class="steps"><li><span class="step-idx">01</span><div><h4>① 填设计卡</h4><p>从本组项目出发，列出 2 个最值得 MCP 化的内部工具能力，写清读写类型与权限要求。</p></div></li><li><span class="step-idx">02</span><div><h4>② 分支分析</h4><p>选示例仓库中的一个函数，让 AI 输出分支与边界分析——先分析，不急着写测试。</p></div></li><li><span class="step-idx">03</span><div><h4>③ 用例评审</h4><p>让 AI 生成用例清单并人工评审，对照四象限检查覆盖是否够。</p></div></li><li><span class="step-idx">04</span><div><h4>④ 跑通验证</h4><p>按清单生成测试代码并运行，看覆盖率是否达标——跑通才算数。</p></div></li><li><span class="step-idx">05</span><div><h4>⑤ 讲师点评</h4><p>讲师点评各组用例质量，重点查“恒真断言”这类无效测试。</p></div></li></ol>
+      <div class="lab-meta">
+        <div><h4>交付物</h4><ul class="checklist"><li>1 份 MCP 场景设计卡（系统能力、读写类型、权限要求三栏）</li><li>1 套通过运行验证的单元测试</li></ul></div>
+        <div><h4>验收要点</h4><ul class="list"><li>设计卡两项能力写清读写类型与权限要求</li><li>用例清单覆盖四象限，经人工评审后才生成代码</li><li>测试能实际跑通，覆盖率对得上</li><li>没有“恒真断言”等无效测试</li></ul></div>
+      </div>
+    </section>
+
+    <section class="lesson takeaways" id="takeaways">
+      <p class="kicker">本模块要点</p>
+      <h2>带走这 6 条</h2>
+      <ol class="take-list"><li>跨栈的门槛由 AI 补齐，事务、并发、安全的边界由人把守。</li><li>MCP 的本质是把“人找信息喂给 AI”换成“AI 自己取信息”。</li><li>写操作必须留人工确认位；不能留痕的能力不上线。</li><li>AI 写测试先分析分支，清单评审过再生成代码。</li><li>覆盖率是体检指标，不是刷出来的成绩。</li><li>写测分离用不同模型，才防得住同源盲点。</li></ol>
+    </section>
+
+    <section class="lesson" id="cheatsheet">
+      <div class="sec-head"><span class="sec-num">▤</span><div>
+        <p class="kicker">一页速查</p><h2>贴在工位上的那一页</h2>
+        <p class="lead">回顾时只看这一块，就够用了。</p></div></div>
+      <div class="cheat-grid"><div class="cheat"><h4>MCP 场景设计卡三栏</h4><ul><li>系统能力：要 AI 替你做哪件事</li><li>读写类型：读还是写，写操作加人工确认</li><li>权限要求：完成这件事的最小能力集</li><li>优先顺序：查询类、高频、读多写少先上</li><li>留痕要求：调用记录查不到就不上线</li></ul></div><div class="cheat"><h4>一组测试的自查清单</h4><ul><li>正常路径：主功能是否按预期</li><li>边界值：最大/最小/空值/临界点</li><li>异常输入：错误类型与非法格式</li><li>并发与事务：锁、竞态、回滚</li><li>无“恒真断言”这类无效用例</li></ul></div></div>
+      <p class="cheat-more"><a href="resources.html">查看全部速查表与模板 <span aria-hidden="true">→</span></a></p>
+    </section>
+
+    <nav class="pager-row" aria-label="模块导航"><a class="pager prev" href="module-1.html"><span>上一模块</span><strong>模块一　AI研发提效全景</strong></a><a class="pager next" href="module-3.html"><span>下一模块</span><strong>模块三　团队规范与安全红线</strong></a></nav>
+  </article>
+</div>
+
+</main><footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <span class="brand-mark">AI</span>
+      <p><strong>AI辅助研发提效与智能体应用实战</strong><br>国网电商科技有限公司 · 一线技术人员培训</p>
+    </div>
+    <div class="footer-col">
+      <h5>课程</h5>
+      <a href="syllabus.html">课程大纲</a><a href="labs.html">实操工坊</a>
+      <a href="cases.html">案例库</a><a href="quiz.html">自测闯关</a>
+    </div>
+    <div class="footer-col">
+      <h5>八个模块</h5>
+      <a href="module-1.html">D1 · AI研发提效全景</a><a href="module-2.html">D1 · AI编码进阶</a><a href="module-3.html">D1 · 团队规范与安全红线</a><a href="module-4.html">D1 · 深度问题与Harness工程</a><a href="module-5.html">D2 · 智能体应用构建</a><a href="module-6.html">D2 · 提示词工程实战</a><a href="module-7.html">D2 · 综合实战</a><a href="module-8.html">D2 · 保密前提下的AI办公实战</a>
+    </div>
+    <div class="footer-col">
+      <h5>资料</h5>
+      <a href="resources.html">速查表与模板</a><a href="glossary.html">术语表</a>
+      <a href="about.html">讲师与课程说明</a><a href="search.html">站内检索</a>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <span>内容整理自两天课程课件（共 193 页）· 内部培训使用</span>
+    <span>关俊利 · 2天 · 12小时</span>
+  </div>
+</footer>
+<button class="to-top" type="button" data-to-top aria-label="回到顶部">↑</button>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

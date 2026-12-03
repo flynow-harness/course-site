@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>模块七 综合实战 · AI辅助研发提效与智能体应用实战</title>
+<meta name="description" content="模块七：任务型智能体原型搭建与路演。在85分钟内把上午的方案跑成可运行原型：闭环完整、护栏真实生效、评测可追溯，并用四句话讲清价值。">
+<meta property="og:title" content="模块七 综合实战 · AI辅助研发提效与智能体应用实战">
+<meta property="og:description" content="模块七：任务型智能体原型搭建与路演。在85分钟内把上午的方案跑成可运行原型：闭环完整、护栏真实生效、评测可追溯，并用四句话讲清价值。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E5B43'/%3E%3Ctext x='16' y='22' font-family='Helvetica,Arial' font-size='14' font-weight='700' fill='%23FBFAF7' text-anchor='middle'%3EAI%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="page-module">
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="课程首页">
+      <span class="brand-mark">AI</span>
+      <span class="brand-text"><strong>AI辅助研发提效</strong><em>课程教学网站</em></span>
+    </a>
+    <nav class="nav" id="site-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="syllabus.html">课程大纲</a>
+      <div class="nav-drop" data-drop>
+        <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="mod-menu">
+          八模块<span class="caret" aria-hidden="true"></span>
+        </button>
+        <div class="nav-menu" id="mod-menu"><a class="nav-menu-item" href="module-1.html"><span class="mm-day">D1</span><span class="mm-body"><strong>模块一　AI研发提效全景</strong><em>09:10–10:35 · 85分钟</em></span></a><a class="nav-menu-item" href="module-2.html"><span class="mm-day">D1</span><span class="mm-body"><strong>模块二　AI编码进阶</strong><em>10:45–12:00 · 75分钟</em></span></a><a class="nav-menu-item" href="module-3.html"><span class="mm-day">D1</span><span class="mm-body"><strong>模块三　团队规范与安全红线</strong><em>14:40–15:55 · 75分钟</em></span></a><a class="nav-menu-item" href="module-4.html"><span class="mm-day">D1</span><span class="mm-body"><strong>模块四　深度问题与Harness工程</strong><em>16:05–17:30 · 85分钟</em></span></a><a class="nav-menu-item" href="module-5.html"><span class="mm-day">D2</span><span class="mm-body"><strong>模块五　智能体应用构建</strong><em>09:10–10:35 · 85分钟</em></span></a><a class="nav-menu-item" href="module-6.html"><span class="mm-day">D2</span><span class="mm-body"><strong>模块六　提示词工程实战</strong><em>10:45–12:00 · 75分钟</em></span></a><a class="nav-menu-item is-current" href="module-7.html"><span class="mm-day">D2</span><span class="mm-body"><strong>模块七　综合实战</strong><em>14:30–15:55 · 85分钟</em></span></a><a class="nav-menu-item" href="module-8.html"><span class="mm-day">D2</span><span class="mm-body"><strong>模块八　保密前提下的AI办公实战</strong><em>16:05–17:30 · 85分钟</em></span></a></div>
+      </div>
+      <a href="labs.html">实操工坊</a>
+      <a href="cases.html">案例库</a>
+      <a href="resources.html">速查资源</a>
+      <a href="glossary.html">术语表</a>
+      <a href="quiz.html">自测</a>
+    </nav>
+    <div class="header-side">
+      <a class="progress-pill" href="syllabus.html" data-progress hidden aria-label="学习进度">
+        <span data-progress-num>0</span><em>/8</em>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<nav class="crumbs wrap" aria-label="面包屑">
+  <a href="index.html">首页</a><span>/</span><a href="syllabus.html">课程大纲</a>
+  <span>/</span><span>模块七</span>
+</nav>
+
+<header class="mod-hero" data-day="2">
+  <div class="wrap">
+    <div class="mod-hero-top">
+      <p class="eyebrow">第二天 · 14:30–15:55 · 85分钟</p>
+      <h1><span class="mh-no">模块七</span>综合实战</h1>
+      <p class="mod-sub">任务型智能体原型搭建与路演</p>
+    </div>
+    <div class="mod-goal">
+      <p class="side-label">本模块目标</p>
+      <p class="goal-text">在85分钟内把上午的方案跑成可运行原型：闭环完整、护栏真实生效、评测可追溯，并用四句话讲清价值。</p>
+      <ul class="outcome-list"><li>每组交付一个可运行原型：“接收任务→规划拆解→调用工具→产出结果”闭环跑通</li><li>至少一个工具调用（Function Calling）被真实调用，低置信度转人工与危险操作确认各一处真实生效</li><li>一份评测记录：评测case逐条结果、失败模式清单、现场修复内容</li><li>一份按优先级排序的改进清单，直接作为回公司后的落地改进顺序</li></ul>
+    </div>
+  </div>
+</header>
+
+<div class="wrap mod-layout">
+  <aside class="mod-side" aria-label="本模块目录">
+    <details class="side-details" open>
+      <summary class="side-label">本模块目录</summary>
+      <ol class="side-toc"><li><a href="#s1"><span>01</span>检验全链路能力：从方案到可运行原型</a></li><li><a href="#s2"><span>02</span>85分钟拆成三段：原型不求全，求闭环</a></li><li><a href="#s3"><span>03</span>对照检查：什么叫“可运行原型”</a></li><li><a href="#s4"><span>04</span>护栏要能现场指出来，不是写在文档里</a></li><li><a href="#s5"><span>05</span>四大维度百分制：组间互评与讲师同口径</a></li><li><a href="#s6"><span>06</span>每组5分钟：讲好四句话</a></li><li><a href="#s7"><span>07</span>三份交付物直接对接回岗落地</a></li><li><a href="#s8"><span>08</span>从评分表反推：这些坑每次都有人踩</a></li><li><a href="#case"><span>★</span>案例：任务型智能体原型：从方案到路演</a></li><li><a href="#lab"><span>◎</span>实操：85分钟：搭原型、跑评测、上路演</a></li><li><a href="#takeaways"><span>✓</span>本模块要点</a></li><li><a href="#cheatsheet"><span>▤</span>一页速查</a></li></ol>
+    </details>
+    <div class="side-actions">
+      <button class="btn btn-small btn-ghost" type="button" data-complete="7" data-complete-label="标记已学完">标记已学完</button>
+      <a class="btn btn-small btn-ghost" href="quiz.html?m=7">本模块自测</a>
+    </div>
+  </aside>
+
+  <article class="mod-body">
+    <section class="map-block">
+      <div class="sec-head"><span class="sec-num">◎</span><div>
+        <p class="kicker">学习地图</p><h2>本模块的七个抓手</h2>
+        <p class="lead">先看全景，再逐节深入——每一节都能独立复习。</p></div></div>
+      <div class="map-grid"><div class="map-card"><span>7.1</span><h4>实战目标</h4><p>全链路压力测试与最低验收线</p></div><div class="map-card"><span>7.2</span><h4>作战时间表</h4><p>搭建40分钟 / 评测15分钟 / 路演25分钟</p></div><div class="map-card"><span>7.3</span><h4>搭建要求</h4><p>最小闭环与必备护栏的对照检查</p></div><div class="map-card"><span>7.4</span><h4>必备护栏</h4><p>转人工与确认节点必须真实生效</p></div><div class="map-card"><span>7.5</span><h4>评分表</h4><p>四维百分制，组间互评与讲师同口径</p></div><div class="map-card"><span>7.6</span><h4>路演答辩</h4><p>每组5分钟，讲好四句话</p></div><div class="map-card"><span>7.7</span><h4>交付物与落地</h4><p>原型、评测记录、改进清单三件套</p></div></div>
+    </section>
+    <section class="lesson" id="s1">
+  <div class="sec-head"><span class="sec-num">01</span><div>
+    <p class="kicker">7.1 · 实战目标</p>
+    <h2>检验全链路能力：从方案到可运行原型</h2>
+    <p class="lead">这不是演示作业，而是两天学习成果的压力测试。</p></div></div>
+  <p class="p">整合两天所学，每组交付一个可运行的智能体原型。检验的是<strong>大模型 + 工具调用 + RAG + 工作流 + Harness 工程</strong>的整条链路：从方案到可运行原型。</p>
+<ul class="list"><li><strong>检验什么</strong>｜大模型＋工具调用＋RAG＋工作流＋Harness工程，从方案到原型</li><li><strong>用什么搭</strong>｜公司统一模型渠道、低代码智能体平台或代码环境，任选其一</li><li><strong>直接复用</strong>｜上午的方案设计、《Harness设计画布》、评测case全部拿来用</li><li><strong>交付什么</strong>｜可运行原型 + 评测记录 + 改进清单，每组各一份</li><li><strong>底线</strong>｜四环闭环完整，且护栏与确认节点真实生效，不是写在文档里</li></ul>
+<aside class="callout callout-key"><span class="callout-tag">要点</span><div><h4>最低验收线</h4><p>至少实现“接收任务→规划拆解→调用工具→产出结果”的完整闭环，且护栏与确认节点真实生效——这两条不过，原型不算跑通。</p></div></aside>
+</section><section class="lesson" id="s2">
+  <div class="sec-head"><span class="sec-num">02</span><div>
+    <p class="kicker">7.2 · 作战时间表</p>
+    <h2>85分钟拆成三段：原型不求全，求闭环</h2>
+    <p class="lead">按三个阶段推进，时间是硬约束——到点即停，裁范围不裁闭环。</p></div></div>
+  <div class="metrics"><div class="metric"><strong>40分钟</strong><span>搭建</span></div><div class="metric"><strong>15分钟</strong><span>评测</span></div><div class="metric"><strong>25分钟</strong><span>路演答辩</span></div></div>
+<div class="table-wrap"><table><thead><tr><th>阶段</th><th>时长</th><th>要做什么</th><th>到点没完成怎么办</th></tr></thead><tbody><tr><td>搭建</td><td>40分钟</td><td>配System Prompt与工具描述、接入知识库、定义工作流骨架、设置护栏与确认节点</td><td>立即裁剪范围，保闭环</td></tr><tr><td>评测</td><td>15分钟</td><td>用上午的评测case运行原型，记录成功率与失败模式，现场修复一个最主要的问题</td><td>只修最主要的一个，其余进改进清单</td></tr><tr><td>路演答辩</td><td>25分钟</td><td>每组5分钟演示真实任务执行过程，其他组按评分表打分并提1个质疑问题，路演组现场答辩</td><td>严格控时：演示5分钟，答辩即问即答</td></tr></tbody></table></div>
+<ul class="list"><li><strong>1人配System Prompt</strong>｜先定角色、边界与输出格式</li><li><strong>1人接工具与知识库</strong>｜工具描述与知识来源同步接通</li><li><strong>1人跑评测记录</strong>｜逐条记通过/失败与失败模式</li><li><strong>1–2人准备路演</strong>｜按四句话组织演示脚本</li><li><strong>并行推进</strong>｜串行做，85分钟一定不够</li></ul>
+</section><section class="lesson" id="s3">
+  <div class="sec-head"><span class="sec-num">03</span><div>
+    <p class="kicker">7.3 · 搭建要求</p>
+    <h2>对照检查：什么叫“可运行原型”</h2>
+    <p class="lead">逐条对照打钩，全部满足才算“可运行原型”。</p></div></div>
+  <p class="p">40分钟里只做四件事：配System Prompt与工具描述、接入知识库、定义工作流骨架、设置护栏与确认节点。做完立刻对照下列检查，别急着美化界面。</p>
+<div class="cards"><div class="card"><span class="card-num">01</span><h4>完整闭环</h4><p>接收任务→规划拆解→调用工具→产出结果，四环缺一不可。</p></div><div class="card"><span class="card-num">02</span><h4>护栏生效</h4><p>低置信度转人工、危险操作人工确认，至少各有一处真实生效，不是写在文档里。</p></div><div class="card"><span class="card-num">03</span><h4>工具真实调用</h4><p>至少一个Function Calling工具被真实调用，可用Mock服务，不允许贴假数据冒充。</p></div><div class="card"><span class="card-num">04</span><h4>评测可追溯</h4><p>评测case逐条记录：通过/失败、失败模式、现场修复内容。</p></div></div>
+<aside class="callout callout-warn"><span class="callout-tag">注意</span><div><h4>常见翻车点</h4><p>把大部分时间花在UI和演示话术上，闭环反而没跑通——评分表里任务完成度与工程质量占60%，先保闭环。</p></div></aside>
+</section><section class="lesson" id="s4">
+  <div class="sec-head"><span class="sec-num">04</span><div>
+    <p class="kicker">7.4 · 必备护栏</p>
+    <h2>护栏要能现场指出来，不是写在文档里</h2>
+    <p class="lead">低置信度转人工、危险操作人工确认，各至少一处真实生效。</p></div></div>
+  <div class="compare"><div class="cmp cmp-bad"><h4>文档里的护栏</h4><ul><li>方案里写了“低置信度转人工”，原型里没有这个分支</li><li>删除、提交类操作直接执行，事后补一句“建议确认”</li><li>评测case从没触发过一次转人工，也说不清阈值在哪</li></ul></div><div class="cmp cmp-good"><h4>真实生效的护栏</h4><ul><li>置信度低于阈值即中断，带上已收集的上下文转人工</li><li>危险操作前弹出确认节点，未经确认不调工具</li><li>评测case里专门有一条验证护栏被触发</li></ul></div></div>
+<p class="p">护栏在本模块不是加分项，而是验收项。它是答辩四句话里的第三句——路演时直接在原型上跑一遍，让评审看到转人工和确认节点真的拦住了。</p>
+<aside class="callout callout-tip"><span class="callout-tag">提示</span><div><h4>质疑方向就在这</h4><p>组间互评的标准提问：护栏失效场景、成本估算、失败case归因。护栏讲不清，这一项分数一定难看。</p></div></aside>
+</section><section class="lesson" id="s5">
+  <div class="sec-head"><span class="sec-num">05</span><div>
+    <p class="kicker">7.5 · 评分表</p>
+    <h2>四大维度百分制：组间互评与讲师同口径</h2>
+    <p class="lead">其他组按此表打分，讲师点评同口径——路演前逐条自评一遍。</p></div></div>
+  <div class="table-wrap"><table><thead><tr><th>维度</th><th>权重</th><th>看什么</th></tr></thead><tbody><tr><td>任务完成度</td><td>30%</td><td>闭环是否完整、真实任务是否跑通、产出结果是否可用</td></tr><tr><td>工程质量</td><td>30%</td><td>工具描述质量、工作流骨架合理性、System Prompt结构完整性</td></tr><tr><td>护栏与评测</td><td>20%</td><td>转人工与确认节点是否生效、评测case记录是否完整、失败归因是否到位</td></tr><tr><td>路演表现</td><td>20%</td><td>能否讲清“什么场景、怎么装配、护栏在哪、如何验证效果”</td></tr></tbody></table></div>
+<aside class="callout callout-key"><span class="callout-tag">要点</span><div><h4>分数大头在前两项</h4><p>任务完成度与工程质量合计60%——搭建时间不够，先砍UI与话术，别砍闭环。</p></div></aside>
+<ul class="list"><li><strong>路演前逐条自评</strong>｜四个维度对一遍，最弱那项就是最后十分钟要补的</li><li><strong>互评也是学习</strong>｜给别组打分时，顺手对照自己的原型</li><li><strong>提问三个方向</strong>｜护栏失效场景、成本估算、失败case归因</li></ul>
+</section><section class="lesson" id="s6">
+  <div class="sec-head"><span class="sec-num">06</span><div>
+    <p class="kicker">7.6 · 路演答辩</p>
+    <h2>每组5分钟：讲好四句话</h2>
+    <p class="lead">演示真实任务执行过程，拒绝念稿与截图。</p></div></div>
+  <p class="p">25分钟路演，每组5分钟：先现场跑一遍真实任务，再接受1个质疑问题并现场回应。四句话讲完，评审心里已经有分。</p>
+<ol class="steps"><li><span class="step-idx">01</span><div><h4>① 什么场景</h4><p>解决谁的什么问题，为什么值得用智能体做——一句话让听众记住。</p></div></li><li><span class="step-idx">02</span><div><h4>② 怎么装配</h4><p>四件套各落在哪：工具清单、知识来源、工作流骨架。</p></div></li><li><span class="step-idx">03</span><div><h4>③ 护栏在哪</h4><p>低置信度与危险操作的兜底设计，现场指给大家看。</p></div></li><li><span class="step-idx">04</span><div><h4>④ 如何验证</h4><p>评测case跑了多少条、成功率多少、修了什么。</p></div></li></ol>
+<ul class="list"><li><strong>演示方式</strong>｜现场执行真实任务，拒绝念稿与截图</li><li><strong>质疑环节</strong>｜每组答辩后接受1个质疑问题，现场回应</li><li><strong>讲师点评</strong>｜综合点评并评选最佳原型</li><li><strong>落地排序</strong>｜讲师指出各组回公司后的落地改进优先级</li></ul>
+</section><section class="lesson" id="s7">
+  <div class="sec-head"><span class="sec-num">07</span><div>
+    <p class="kicker">7.7 · 交付物</p>
+    <h2>三份交付物直接对接回岗落地</h2>
+    <p class="lead">实战结束不是终点：三份交付物就是回岗落地的起点。</p></div></div>
+  <div class="cards"><div class="card"><span class="card-num">01</span><h4>可运行原型</h4><p>代码或低代码配置成果，附运行说明——回岗后小流量试运行的起点。</p></div><div class="card"><span class="card-num">02</span><h4>评测记录</h4><p>评测case逐条结果、失败模式清单、现场修复记录——下一步迭代的backlog。</p></div><div class="card"><span class="card-num">03</span><h4>改进清单</h4><p>讲师点评＋组间质疑合并为改进项，按优先级排序——回公司后的落地改进顺序。</p></div></div>
+<p class="p">价值在于衔接：培训实战孵化的原型可转化为准生产级方案，这正是课程组织收益里“缩短智能体应用落地周期”的来源。</p>
+<aside class="callout callout-tip"><span class="callout-tag">提示</span><div><h4>交之前确认</h4><p>原型能跑、评测记录能拿出来、改进清单有优先级——三件齐了才谈得上小流量试运行。</p></div></aside>
+</section><section class="lesson" id="s8">
+  <div class="sec-head"><span class="sec-num">08</span><div>
+    <p class="kicker">7.8 · 常见失分点</p>
+    <h2>从评分表反推：这些坑每次都有人踩</h2>
+    <p class="lead">失分大多不在技术难度，而在时间分配与验收口径。</p></div></div>
+  <ul class="checklist"><li>把时间花在UI与演示话术上，闭环没跑通（任务完成度与工程质量占60%）</li><li>用“贴假数据”冒充工具调用（Function Calling），一问就露</li><li>护栏只写在文档里，转人工与确认节点一次没触发</li><li>评测case没有逐条记录，说不清成功率与失败模式</li><li>路演念稿或放截图，讲不清场景、装配、护栏、验证</li><li>40分钟到点还在加功能，不肯裁剪范围保闭环</li></ul>
+<aside class="callout callout-key"><span class="callout-tag">要点</span><div><h4>上台前三问</h4><p>闭环跑通了吗？护栏触发过吗？评测记录能拿出来吗——三个“是”再去演示。</p></div></aside>
+</section>
+
+    <section class="lesson case-block" id="case">
+      <div class="sec-head"><span class="sec-num">★</span><div>
+        <p class="kicker">实战任务</p><h2>任务型智能体原型：从方案到路演</h2>
+        <p class="lead">从背景到做法再到结果，重点看“哪些动作带来了变化”。</p></div></div>
+      <div class="case-grid">
+        <div class="case-col"><h4>背景</h4><p>两天课程的收口是一次实战：把上午产出的方案设计、《Harness设计画布》与评测case全部直接复用，在85分钟内搭成可运行原型并现场路演。</p><p>选题范围不另设，就是各组上午自己选定的任务场景；公司统一模型渠道、低代码智能体平台或代码环境任选，要求只有一个——跑通“接收任务→规划拆解→调用工具→产出结果”。</p></div>
+        <div class="case-col"><h4>做法</h4><ol class="steps compact"><li><span class="step-idx">01</span><div><p>先裁范围再动手：40分钟配System Prompt与工具描述、接入知识库、定义工作流骨架、设置护栏与确认节点；搭不完立即裁剪范围，保闭环。</p></div></li><li><span class="step-idx">02</span><div><p>并行分工：1人配System Prompt、1人接工具与知识库、1人跑评测记录、1–2人准备路演——串行做赶不上时间表。</p></div></li><li><span class="step-idx">03</span><div><p>评测15分钟只解决一个最主要的问题：用上午的评测case跑原型，逐条记录成功率与失败模式，其余问题进改进清单。</p></div></li><li><span class="step-idx">04</span><div><p>路演按四句话组织：什么场景、怎么装配、护栏在哪、如何验证；现场跑真实任务，不念稿、不放截图，并现场回应1个质疑问题。</p></div></li></ol></div>
+      </div>
+      <div class="metrics case-metrics"><div class="metric"><strong>30%</strong><span>任务完成度</span></div><div class="metric"><strong>30%</strong><span>工程质量</span></div><div class="metric"><strong>20%</strong><span>护栏与评测</span></div><div class="metric"><strong>20%</strong><span>路演表现</span></div></div>
+      <div class="case-lessons"><h4>关键经验</h4><ul class="list"><li>时间是硬约束：40分钟搭不完，说明方案过大——裁剪比加班有效。</li><li>分数大头在闭环与工程质量，UI和话术撑不起任务完成度。</li><li>评测记录与改进清单就是复盘资产：现场修的每一个问题，都是回岗迭代的backlog。</li></ul></div>
+    </section>
+
+    <section class="lesson lab-block" id="lab">
+      <div class="sec-head"><span class="sec-num">◎</span><div>
+        <p class="kicker">动手实操 · 85分钟</p><h2>85分钟：搭原型、跑评测、上路演</h2>
+        <p class="lead">每组交付一个闭环跑通、护栏真实生效、评测可追溯的可运行原型，并用四句话讲清价值。</p></div></div>
+      <ol class="steps"><li><span class="step-idx">01</span><div><h4>① 搭建骨架（40分钟）</h4><p>配System Prompt与工具描述、接入知识库、定义工作流骨架，先把“接收任务→规划拆解→调用工具→产出结果”接起来。</p></div></li><li><span class="step-idx">02</span><div><h4>② 设护栏与确认节点</h4><p>低置信度转人工、危险操作人工确认，至少各有一处真实生效，并能在原型上现场触发。</p></div></li><li><span class="step-idx">03</span><div><h4>③ 接真实工具</h4><p>至少一个Function Calling工具被真实调用，可用Mock服务，不允许贴假数据冒充。</p></div></li><li><span class="step-idx">04</span><div><h4>④ 跑评测（15分钟）</h4><p>用上午的评测case逐条跑，记录通过/失败与失败模式，现场修复一个最主要的问题，其余进改进清单。</p></div></li><li><span class="step-idx">05</span><div><h4>⑤ 路演答辩（25分钟）</h4><p>每组5分钟演示真实任务执行过程，按四句话讲，接受1个质疑问题现场回应；讲师点评并评选最佳原型。</p></div></li></ol>
+      <div class="lab-meta">
+        <div><h4>交付物</h4><ul class="checklist"><li>可运行原型：代码或低代码配置成果，附运行说明</li><li>评测记录：评测case逐条结果、失败模式清单、现场修复记录</li><li>改进清单：讲师点评与组间质疑合并为改进项，按优先级排序</li></ul></div>
+        <div><h4>验收要点</h4><ul class="list"><li>任务完成度（30%）：闭环完整、真实任务跑通、产出结果可用</li><li>工程质量（30%）：工具描述质量、工作流骨架合理性、System Prompt结构完整性</li><li>护栏与评测（20%）：转人工与确认节点生效、评测case记录完整、失败归因到位</li><li>路演表现（20%）：讲清什么场景、怎么装配、护栏在哪、如何验证效果</li><li>底线：四环闭环缺一不可，且护栏与确认节点真实生效，否则不计为可运行原型</li></ul></div>
+      </div>
+    </section>
+
+    <section class="lesson takeaways" id="takeaways">
+      <p class="kicker">本模块要点</p>
+      <h2>带走这 5 条</h2>
+      <ol class="take-list"><li>模块七考的不是创意，是闭环：任务进、拆解、调工具、出结果，四环缺一不可。</li><li>40分钟搭不完就裁范围，别裁闭环——UI与演示话术是最先该砍的。</li><li>护栏是验收项：低置信度转人工与危险操作确认，各至少一处真实生效。</li><li>评分四维30%／30%／20%／20%，任务完成度与工程质量合计60%，是保底分。</li><li>三份交付物（原型、评测记录、改进清单）就是回公司后的落地顺序。</li></ol>
+    </section>
+
+    <section class="lesson" id="cheatsheet">
+      <div class="sec-head"><span class="sec-num">▤</span><div>
+        <p class="kicker">一页速查</p><h2>贴在工位上的那一页</h2>
+        <p class="lead">回顾时只看这一块，就够用了。</p></div></div>
+      <div class="cheat-grid"><div class="cheat"><h4>路演四句话</h4><ul><li>什么场景：解决谁的什么问题</li><li>怎么装配：工具清单、知识来源、工作流骨架</li><li>护栏在哪：低置信度与危险操作兜底</li><li>如何验证：跑了多少case、成功率、修了什么</li></ul></div><div class="cheat"><h4>原型验收自检</h4><ul><li>闭环四环齐全</li><li>至少一个工具被真实调用</li><li>转人工与确认节点各一处生效</li><li>评测case逐条可追溯</li><li>附运行说明</li></ul></div><div class="cheat"><h4>时间表硬约束</h4><ul><li>搭建40分钟</li><li>评测15分钟</li><li>路演答辩25分钟</li><li>每组演示5分钟</li><li>到点即停，保闭环</li></ul></div></div>
+      <p class="cheat-more"><a href="resources.html">查看全部速查表与模板 <span aria-hidden="true">→</span></a></p>
+    </section>
+
+    <nav class="pager-row" aria-label="模块导航"><a class="pager prev" href="module-6.html"><span>上一模块</span><strong>模块六　提示词工程实战</strong></a><a class="pager next" href="module-8.html"><span>下一模块</span><strong>模块八　保密前提下的AI办公实战</strong></a></nav>
+  </article>
+</div>
+
+</main><footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <span class="brand-mark">AI</span>
+      <p><strong>AI辅助研发提效与智能体应用实战</strong><br>国网电商科技有限公司 · 一线技术人员培训</p>
+    </div>
+    <div class="footer-col">
+      <h5>课程</h5>
+      <a href="syllabus.html">课程大纲</a><a href="labs.html">实操工坊</a>
+      <a href="cases.html">案例库</a><a href="quiz.html">自测闯关</a>
+    </div>
+    <div class="footer-col">
+      <h5>八个模块</h5>
+      <a href="module-1.html">D1 · AI研发提效全景</a><a href="module-2.html">D1 · AI编码进阶</a><a href="module-3.html">D1 · 团队规范与安全红线</a><a href="module-4.html">D1 · 深度问题与Harness工程</a><a href="module-5.html">D2 · 智能体应用构建</a><a href="module-6.html">D2 · 提示词工程实战</a><a href="module-7.html">D2 · 综合实战</a><a href="module-8.html">D2 · 保密前提下的AI办公实战</a>
+    </div>
+    <div class="footer-col">
+      <h5>资料</h5>
+      <a href="resources.html">速查表与模板</a><a href="glossary.html">术语表</a>
+      <a href="about.html">讲师与课程说明</a><a href="search.html">站内检索</a>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <span>内容整理自两天课程课件（共 193 页）· 内部培训使用</span>
+    <span>关俊利 · 2天 · 12小时</span>
+  </div>
+</footer>
+<button class="to-top" type="button" data-to-top aria-label="回到顶部">↑</button>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>模块四 深度问题与Harness工程 · AI辅助研发提效与智能体应用实战</title>
+<meta name="description" content="模块四：AI辅助研发深度问题剖析与Harness工程。让学员把 AI 从“能用”推进到“用得起、用得稳”，并用 Harness 五大组成把大模型装配成能落地干活的系统。">
+<meta property="og:title" content="模块四 深度问题与Harness工程 · AI辅助研发提效与智能体应用实战">
+<meta property="og:description" content="模块四：AI辅助研发深度问题剖析与Harness工程。让学员把 AI 从“能用”推进到“用得起、用得稳”，并用 Harness 五大组成把大模型装配成能落地干活的系统。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230E5B43'/%3E%3Ctext x='16' y='22' font-family='Helvetica,Arial' font-size='14' font-weight='700' fill='%23FBFAF7' text-anchor='middle'%3EAI%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="page-module">
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="课程首页">
+      <span class="brand-mark">AI</span>
+      <span class="brand-text"><strong>AI辅助研发提效</strong><em>课程教学网站</em></span>
+    </a>
+    <nav class="nav" id="site-nav" aria-label="主导航">
+      <a href="index.html">首页</a>
+      <a href="syllabus.html">课程大纲</a>
+      <div class="nav-drop" data-drop>
+        <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="mod-menu">
+          八模块<span class="caret" aria-hidden="true"></span>
+        </button>
+        <div class="nav-menu" id="mod-menu"><a class="nav-menu-item" href="module-1.html"><span class="mm-day">D1</span><span class="mm-body"><strong>模块一　AI研发提效全景</strong><em>09:10–10:35 · 85分钟</em></span></a><a class="nav-menu-item" href="module-2.html"><span class="mm-day">D1</span><span class="mm-body"><strong>模块二　AI编码进阶</strong><em>10:45–12:00 · 75分钟</em></span></a><a class="nav-menu-item" href="module-3.html"><span class="mm-day">D1</span><span class="mm-body"><strong>模块三　团队规范与安全红线</strong><em>14:40–15:55 · 75分钟</em></span></a><a class="nav-menu-item is-current" href="module-4.html"><span class="mm-day">D1</span><span class="mm-body"><strong>模块四　深度问题与Harness工程</strong><em>16:05–17:30 · 85分钟</em></span></a><a class="nav-menu-item" href="module-5.html"><span class="mm-day">D2</span><span class="mm-body"><strong>模块五　智能体应用构建</strong><em>09:10–10:35 · 85分钟</em></span></a><a class="nav-menu-item" href="module-6.html"><span class="mm-day">D2</span><span class="mm-body"><strong>模块六　提示词工程实战</strong><em>10:45–12:00 · 75分钟</em></span></a><a class="nav-menu-item" href="module-7.html"><span class="mm-day">D2</span><span class="mm-body"><strong>模块七　综合实战</strong><em>14:30–15:55 · 85分钟</em></span></a><a class="nav-menu-item" href="module-8.html"><span class="mm-day">D2</span><span class="mm-body"><strong>模块八　保密前提下的AI办公实战</strong><em>16:05–17:30 · 85分钟</em></span></a></div>
+      </div>
+      <a href="labs.html">实操工坊</a>
+      <a href="cases.html">案例库</a>
+      <a href="resources.html">速查资源</a>
+      <a href="glossary.html">术语表</a>
+      <a href="quiz.html">自测</a>
+    </nav>
+    <div class="header-side">
+      <a class="progress-pill" href="syllabus.html" data-progress hidden aria-label="学习进度">
+        <span data-progress-num>0</span><em>/8</em>
+      </a>
+      <button class="nav-toggle" type="button" aria-label="打开导航" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main">
+
+<nav class="crumbs wrap" aria-label="面包屑">
+  <a href="index.html">首页</a><span>/</span><a href="syllabus.html">课程大纲</a>
+  <span>/</span><span>模块四</span>
+</nav>
+
+<header class="mod-hero" data-day="1">
+  <div class="wrap">
+    <div class="mod-hero-top">
+      <p class="eyebrow">第一天 · 16:05–17:30 · 85分钟</p>
+      <h1><span class="mh-no">模块四</span>深度问题与Harness工程</h1>
+      <p class="mod-sub">AI辅助研发深度问题剖析与Harness工程</p>
+    </div>
+    <div class="mod-goal">
+      <p class="side-label">本模块目标</p>
+      <p class="goal-text">让学员把 AI 从“能用”推进到“用得起、用得稳”，并用 Harness 五大组成把大模型装配成能落地干活的系统。</p>
+      <ul class="outcome-list"><li>能拆出一次调用的成本构成，并指出放大它的三个来源</li><li>能对四类隐性成本各给出一个治理动作，并排出落地顺序</li><li>能判断“AI 胡说”属于幻觉、时效还是上下文问题，并对症处理</li><li>能画出本组一个重复性任务的 Harness 设计画布</li></ul>
+    </div>
+  </div>
+</header>
+
+<div class="wrap mod-layout">
+  <aside class="mod-side" aria-label="本模块目录">
+    <details class="side-details" open>
+      <summary class="side-label">本模块目录</summary>
+      <ol class="side-toc"><li><a href="#s1"><span>01</span>从“会用”到“用得起、用得稳”</a></li><li><a href="#s2"><span>02</span>成本从哪里来：一个公式 + 一个放大器</a></li><li><a href="#s3"><span>03</span>隐性成本四类：账单之外的浪费</a></li><li><a href="#s4"><span>04</span>治理手段一：缓存——命中的请求成本趋近于零</a></li><li><a href="#s5"><span>05</span>治理手段二：分级路由——小活给小模型</a></li><li><a href="#s6"><span>06</span>治理手段三：会话压缩——控制上下文总量</a></li><li><a href="#s7"><span>07</span>成本看板与异常排查：先看得见，再管得住</a></li><li><a href="#s8"><span>08</span>提升项目上下文能力的两招</a></li><li><a href="#s9"><span>09</span>长上下文不是万能的：窗口变长 ≠ 可以乱塞</a></li><li><a href="#s10"><span>10</span>幻觉与知识时效性：两条对策</a></li><li><a href="#s11"><span>11</span>输出不确定性：用确定性校验兜底</a></li><li><a href="#s12"><span>12</span>Harness 是什么：模型是发动机，Harness 是整车</a></li><li><a href="#s13"><span>13</span>Harness 五大组成：各管一件事</a></li><li><a href="#s14"><span>14</span>用 Harness 思想改造日常工作</a></li><li><a href="#case"><span>★</span>案例：某团队用 Harness 思想搭建“接口文档同步智能体”</a></li><li><a href="#lab"><span>◎</span>实操：设计本组场景的 Harness 流程图</a></li><li><a href="#takeaways"><span>✓</span>本模块要点</a></li><li><a href="#cheatsheet"><span>▤</span>一页速查</a></li></ol>
+    </details>
+    <div class="side-actions">
+      <button class="btn btn-small btn-ghost" type="button" data-complete="4" data-complete-label="标记已学完">标记已学完</button>
+      <a class="btn btn-small btn-ghost" href="quiz.html?m=4">本模块自测</a>
+    </div>
+  </aside>
+
+  <article class="mod-body">
+    <section class="map-block">
+      <div class="sec-head"><span class="sec-num">◎</span><div>
+        <p class="kicker">学习地图</p><h2>本模块的三个抓手</h2>
+        <p class="lead">先看全景，再逐节深入——每一节都能独立复习。</p></div></div>
+      <div class="map-grid"><div class="map-card"><span>4.1</span><h4>成本治理</h4><p>成本模型、缓存、分级路由、会话压缩、成本看板</p></div><div class="map-card"><span>4.2</span><h4>质量治理</h4><p>上下文工程、幻觉对策、输出不确定性对策</p></div><div class="map-card"><span>4.3</span><h4>Harness 工程</h4><p>上下文组装、工具层、循环控制、护栏、评测</p></div></div>
+    </section>
+    <section class="lesson" id="s1">
+  <div class="sec-head"><span class="sec-num">01</span><div>
+    <p class="kicker">模块四 · 学习地图</p>
+    <h2>从“会用”到“用得起、用得稳”</h2>
+    <p class="lead">成本管住钱包，质量管住输出，Harness 把模型装配成能干活的系统。</p></div></div>
+  <p class="p">模块四分三段推进：<strong>4.1 成本治理</strong>（30分钟）让 AI 用得起，<strong>4.2 质量治理</strong>（25分钟）让输出靠得住，<strong>4.3 Harness 工程</strong>（30分钟）把模型装配成系统。</p>
+<div class="cards"><div class="card"><span class="card-num">4.1</span><h4>成本治理</h4><p>成本模型、缓存、分级路由、会话压缩、成本看板</p></div><div class="card"><span class="card-num">4.2</span><h4>质量治理</h4><p>上下文工程、幻觉对策、输出不确定性对策</p></div><div class="card"><span class="card-num">4.3</span><h4>Harness 工程</h4><p>上下文组装、工具层、循环控制、护栏、评测</p></div></div>
+<ul class="checklist"><li>能说出成本从哪来，以及缓存、分级路由、会话压缩各自省什么</li><li>面对“AI 胡说”，能判断是幻觉、时效还是上下文问题，并对症处理</li><li>能画出本组一个重复性任务的 Harness 设计画布（实操产出）</li></ul>
+</section><section class="lesson" id="s2">
+  <div class="sec-head"><span class="sec-num">02</span><div>
+    <p class="kicker">知识点 4.1 · 成本治理</p>
+    <h2>成本从哪里来：一个公式 + 一个放大器</h2>
+    <p class="lead">看得见的 Token 单价只是冰山一角，治理重点在隐性成本。</p></div></div>
+  <p class="p">单轮成本 = 输入 Token × 单价 + 输出 Token × 单价；智能体的消耗则在这条公式上成倍放大。</p>
+<ul class="list"><li><strong>多轮规划</strong>｜每一轮都携带历史上下文重新计费，轮次越多越贵</li><li><strong>长上下文</strong>｜塞进去的每一段代码、每一份文档都在每一轮被重复计价</li><li><strong>工具回传</strong>｜工具返回的长报文同样计入上下文</li></ul>
+<aside class="callout callout-key"><span class="callout-tag">要点</span><div><h4>放大器从哪来</h4><p>隐性成本四类——重复检索 · 无效重试 · 上下文冗余 · 大模型干小活，下一页逐项展开。</p></div></aside>
+</section><section class="lesson" id="s3">
+  <div class="sec-head"><span class="sec-num">03</span><div>
+    <p class="kicker">知识点 4.1 · 成本治理</p>
+    <h2>隐性成本四类：账单之外的浪费</h2>
+    <p class="lead">账单上涨但产出没涨，按这四类逐项排查，通常至少中两条。</p></div></div>
+  <div class="table-wrap"><table><thead><tr><th>类型</th><th>账单之外的表现</th><th>对应动作</th></tr></thead><tbody><tr><td>重复检索</td><td>同样的问题反复检索、反复喂上下文</td><td>高频问题与检索结果进缓存</td></tr><tr><td>无效重试</td><td>失败后原样重试，错误没有被修正</td><td>重试前先归因：改提示词或换路径</td></tr><tr><td>上下文冗余</td><td>无关历史、整份文档长期驻留上下文</td><td>会话压缩、按需检索、及时裁剪</td></tr><tr><td>大模型干小活</td><td>简单分类、格式转换也用旗舰模型</td><td>分级路由：小活给小模型</td></tr></tbody></table></div>
+<aside class="callout callout-warn"><span class="callout-tag">注意</span><div><h4>自查信号</h4><p>账单上涨但产出没涨，先按这四类逐项排查——通常至少中两条。</p></div></aside>
+</section><section class="lesson" id="s4">
+  <div class="sec-head"><span class="sec-num">04</span><div>
+    <p class="kicker">知识点 4.1 · 成本治理</p>
+    <h2>治理手段一：缓存——命中的请求成本趋近于零</h2>
+    <p class="lead">性价比最高的一招，先做它。</p></div></div>
+  <div class="cards"><div class="card"><span class="card-num">01</span><h4>高频问题答案缓存</h4><p>客服式、制度式高频问答，答案直接缓存复用</p></div><div class="card"><span class="card-num">02</span><h4>检索结果缓存</h4><p>相同或相似查询的检索片段缓存，避免重复检索</p></div><div class="card"><span class="card-num">03</span><h4>模型响应缓存</h4><p>相同输入的模型响应直接返回，不再调模型</p></div></div>
+<ul class="list"><li><strong>时效性</strong>｜答案会过期的内容要设缓存失效策略，别把旧答案当新答案</li><li><strong>命中率优先</strong>｜先统计哪些请求最高频、最重复，缓存收益最大的先行</li></ul>
+<aside class="callout callout-tip"><span class="callout-tag">提示</span><div><h4>先做它</h4><p>命中缓存的请求成本趋近于零，改造投入最小、成本收益最直接。</p></div></aside>
+</section><section class="lesson" id="s5">
+  <div class="sec-head"><span class="sec-num">05</span><div>
+    <p class="kicker">知识点 4.1 · 成本治理</p>
+    <h2>治理手段二：分级路由——小活给小模型</h2>
+    <p class="lead">按任务复杂度动态分派，成本可降一个量级。</p></div></div>
+  <div class="compare"><div class="cmp cmp-neutral"><h4>大模型承接</h4><ul><li>复杂推理</li><li>架构设计</li><li>疑难 Bug</li><li>长链路任务</li></ul></div><div class="cmp cmp-neutral"><h4>小模型承接</h4><ul><li>分类</li><li>抽取</li><li>格式转换</li><li>简单问答</li></ul></div></div>
+<ul class="list"><li><strong>前提</strong>｜先给任务分好级，分类规则可以很简单：关键词、长度、任务类型</li><li><strong>兜底</strong>｜拿不准的任务默认升一级处理，稳定后再下放</li><li><strong>收益</strong>｜按任务复杂度动态分派，成本可降一个量级</li></ul>
+<aside class="callout callout-tip"><span class="callout-tag">提示</span><div><h4>路由不是省钱技巧，是资源调度</h4><p>把旗舰模型留给高价值任务，标准化小活交出去，效果与成本才同时成立。</p></div></aside>
+</section><section class="lesson" id="s6">
+  <div class="sec-head"><span class="sec-num">06</span><div>
+    <p class="kicker">知识点 4.1 · 成本治理</p>
+    <h2>治理手段三：会话压缩——控制上下文总量</h2>
+    <p class="lead">压缩不是删信息，是给关键指令腾地方。</p></div></div>
+  <div class="cards"><div class="card"><span class="card-num">01</span><h4>长会话滚动摘要</h4><p>会话变长时，把早期历史压缩成摘要保留要点，而非全文携带</p></div><div class="card"><span class="card-num">02</span><h4>工具结果摘要回传</h4><p>工具返回的长报文先提炼成摘要再回传，原文留档可查</p></div><div class="card"><span class="card-num">03</span><h4>无关历史及时裁剪</h4><p>话题切换后，及时裁掉不再相关的历史轮次</p></div></div>
+<ul class="list"><li><strong>三类信息不进摘要</strong>｜任务目标、关键约束、验收标准永远全文保留</li><li><strong>压缩后先自测</strong>｜问模型“当前任务是什么”，答得对才继续</li><li><strong>别让关键指令被淹没</strong>｜模块一讲过：压缩就是在给关键指令腾地方</li></ul>
+</section><section class="lesson" id="s7">
+  <div class="sec-head"><span class="sec-num">07</span><div>
+    <p class="kicker">知识点 4.1 · 成本治理</p>
+    <h2>成本看板与异常排查：先看得见，再管得住</h2>
+    <p class="lead">按应用、场景、团队分摊，配预算告警，别等月底才发现。</p></div></div>
+  <p class="p">成本治理要形成闭环：<strong>看板</strong>让消耗可见，<strong>告警</strong>让超支提前，<strong>排查清单</strong>让异常有落点，<strong>节奏</strong>让改造不失控。</p>
+<ul class="list"><li><strong>分摊到能用起来的粒度</strong>｜按应用、按场景、按团队统计 Token 消耗</li><li><strong>预算告警</strong>｜超额前预警，而不是月底才发现</li></ul>
+<ul class="checklist"><li>轮次失控：循环没有上限</li><li>提示词膨胀：上下文越塞越多</li><li>重复调用：同一请求反复发起</li><li>模型错配：小活走了大模型</li></ul>
+<ol class="steps"><li><span class="step-idx">01</span><div><h4>① 第一周：只统计</h4><p>先知道钱花在哪，不动任何策略</p></div></li><li><span class="step-idx">02</span><div><h4>② 第二周：逐项套用</h4><p>对 Top 消耗场景上缓存、分级路由、会话压缩</p></div></li><li><span class="step-idx">03</span><div><h4>③ 持续：看板进周报</h4><p>成本与效果一起看——只看成本会误伤效果，只看效果会烧钱</p></div></li></ol>
+</section><section class="lesson" id="s8">
+  <div class="sec-head"><span class="sec-num">08</span><div>
+    <p class="kicker">知识点 4.2 · 上下文治理</p>
+    <h2>提升项目上下文能力的两招</h2>
+    <p class="lead">喂什么、怎么排、何时裁剪，才是上下文工程的真问题。</p></div></div>
+  <div class="cards"><div class="card"><span class="card-num">01</span><h4>代码库索引</h4><p>按需喂入而非全量塞入：任务涉及哪几个文件，就检索哪几段</p></div><div class="card"><span class="card-num">02</span><h4>结构化状态外置</h4><p>项目约定、接口定义、任务进度放进规则文件与状态文档，模型只读摘要</p></div></div>
+<aside class="callout callout-warn"><span class="callout-tag">注意</span><div><h4>全量塞入的代价</h4><p>既贵又稀释相关性，是“花钱买质量下降”。</p></div></aside>
+<p class="p">模块三的规则文件，在这里同时是“记忆外置”的载体；模块一说的“无记忆”短板，就是靠这两招补上的。</p>
+</section><section class="lesson" id="s9">
+  <div class="sec-head"><span class="sec-num">09</span><div>
+    <p class="kicker">知识点 4.2 · 上下文治理</p>
+    <h2>长上下文不是万能的：窗口变长 ≠ 可以乱塞</h2>
+    <p class="lead">窗口变大不改变相关性排序与去噪的重要性——乱塞只会更贵、更乱。</p></div></div>
+  <ul class="list"><li><strong>窗口变长不等于可以乱塞</strong>｜相关性排序与去噪仍是质量关键</li><li><strong>成本随长度线性增长</strong>｜塞得越多，每一轮越贵</li><li><strong>无关内容是负资产</strong>｜不仅浪费 Token，还稀释关键指令的存在感</li></ul>
+<ol class="steps"><li><span class="step-idx">01</span><div><h4>① 先排序</h4><p>最相关的内容放最显眼的位置</p></div></li><li><span class="step-idx">02</span><div><h4>② 再去噪</h4><p>删掉与当前任务无关的片段</p></div></li><li><span class="step-idx">03</span><div><h4>③ 后补长</h4><p>确认不够再扩大范围，而不是默认全量</p></div></li></ol>
+<blockquote class="quote"><p>上下文窗口是预算，不是仓库。</p><cite>课堂一句话</cite></blockquote>
+</section><section class="lesson" id="s10">
+  <div class="sec-head"><span class="sec-num">10</span><div>
+    <p class="kicker">知识点 4.2 · 幻觉治理</p>
+    <h2>幻觉与知识时效性：两条对策</h2>
+    <p class="lead">没有出处的结论按“待核验”处理，内部事实只能来自内部知识库。</p></div></div>
+  <div class="compare"><div class="cmp cmp-neutral"><h4>对策一：治幻觉</h4><ul><li>要求 AI 输出结论时同时给出依据与出处，没出处的标“待核验”</li><li>涉及数字、条款、接口行为的结论必须人工回查</li><li>知识型问题必须检索增强（RAG）：先查资料再回答</li></ul></div><div class="cmp cmp-neutral"><h4>对策二：治时效</h4><ul><li>框架新特性、版本差异以官方文档为准，把最新文档喂给 AI</li><li>训练知识有截止日期（模块一：四大局限），“最新”它天然不擅长</li><li>内部规范、内部接口的事实只能来自内部知识库</li></ul></div></div>
+<aside class="callout callout-warn"><span class="callout-tag">注意</span><div><h4>编不出来就得查</h4><p>内部规范与内部接口的“事实”，不能靠模型编，只能来自内部知识库。</p></div></aside>
+</section><section class="lesson" id="s11">
+  <div class="sec-head"><span class="sec-num">11</span><div>
+    <p class="kicker">知识点 4.2 · 不确定性治理</p>
+    <h2>输出不确定性：用确定性校验兜底</h2>
+    <p class="lead">模型可以不确定，校验必须确定。</p></div></div>
+  <ul class="list"><li><strong>低温度</strong>｜确定性要求高的任务降低采样随机性，减少随机发挥</li><li><strong>结构化输出</strong>｜用 JSON Schema 锁定输出格式，下游系统才能稳定消费</li><li><strong>确定性校验兜底</strong>｜Schema 校验、单元测试等硬检查，关键任务必设</li></ul>
+<p class="p">判断题：“换个更强的模型，输出就稳定了”——<strong>不对</strong>。不确定性是概率模型的固有属性，只能靠工程手段兜住。</p>
+<aside class="callout callout-key"><span class="callout-tag">要点</span><div><h4>心态与机制</h4><p>评审机制接受“AI 会犯错”这一前提，用流程而非信任保质量：不追求“让 AI 不出错”，而追求“出错必被发现”。</p></div></aside>
+</section><section class="lesson" id="s12">
+  <div class="sec-head"><span class="sec-num">12</span><div>
+    <p class="kicker">知识点 4.3 · Harness 工程</p>
+    <h2>Harness 是什么：模型是发动机，Harness 是整车</h2>
+    <p class="lead">Harness 是驱动大模型完成任务的工程脚手架。</p></div></div>
+  <p class="p">Harness（驾驭装置）= 上下文组装 · 工具封装 · 执行循环 · 护栏校验 · 结果评测 的组合体。</p>
+<blockquote class="quote"><p>模型是发动机，Harness 是整车——底盘、传动、刹车、仪表盘缺一不可。发动机再强，没有整车也上不了路。</p><cite>课堂类比</cite></blockquote>
+<ul class="list"><li><strong>差距在工程</strong>｜智能体效果的差距，越来越不取决于模型本身，而取决于 Harness 工程质量</li><li><strong>产品还是 Demo</strong>｜同样的模型，装配得好是产品，装配不好是 Demo</li><li><strong>课程落点</strong>｜这正是第一天课程最后落脚的系统工程视角</li></ul>
+</section><section class="lesson" id="s13">
+  <div class="sec-head"><span class="sec-num">13</span><div>
+    <p class="kicker">知识点 4.3 · Harness 工程</p>
+    <h2>Harness 五大组成：各管一件事</h2>
+    <p class="lead">五块各管一件事，合起来才让发动机上路。</p></div></div>
+  <div class="table-wrap"><table><thead><tr><th>组成</th><th>各自管什么</th></tr></thead><tbody><tr><td>上下文组装器</td><td>系统提示、任务描述、检索片段、工具结果的组合与排序</td></tr><tr><td>工具层</td><td>Function Calling 接口封装：描述清晰、返回精简、错误码明确</td></tr><tr><td>循环控制器</td><td>最大轮数、超时、重试与降级策略，防止智能体“无限思考”</td></tr><tr><td>护栏</td><td>输入注入检测、输出格式校验、危险操作拦截与人工确认位</td></tr><tr><td>评测器</td><td>任务完成判定、质量打分、失败归因记录</td></tr></tbody></table></div>
+<aside class="callout callout-key"><span class="callout-tag">要点</span><div><h4>一句话串起来</h4><p>组装器决定喂什么，工具层决定能做什么，循环控制决定跑多久，护栏决定敢不敢放，评测决定好不好。</p></div></aside>
+</section><section class="lesson" id="s14">
+  <div class="sec-head"><span class="sec-num">14</span><div>
+    <p class="kicker">知识点 4.3 · Harness 工程</p>
+    <h2>用 Harness 思想改造日常工作</h2>
+    <p class="lead">把一个重复性任务拆成四段，每段挂到五大组成上。</p></div></div>
+  <ol class="flow"><li><h4>① 规划</h4><p>检查项清单，由上下文组装器决定喂什么</p></li><li><h4>② 调工具</h4><p>查构建、查变更、读配置，由工具层封装接口</p></li><li><h4>③ 校验</h4><p>规则核对加人工确认位，由护栏兜住</p></li><li><h4>④ 产出</h4><p>检查报告与结果评测记录，由评测器归因</p></li></ol>
+<ul class="list"><li><strong>各自装配</strong>｜写代码的、测试的、审查的各有自己的上下文、工具、护栏与评测</li><li><strong>用接口衔接</strong>｜协作质量取决于接口约定，而非“它们自己商量”</li></ul>
+<aside class="callout callout-tip"><span class="callout-tag">提示</span><div><h4>从哪个任务开始</h4><p>挑“版本发布检查”“接口文档同步”这类高频重复任务，先拆一次。</p></div></aside>
+</section>
+
+    <section class="lesson case-block" id="case">
+      <div class="sec-head"><span class="sec-num">★</span><div>
+        <p class="kicker">案例分析 · 案例四</p><h2>某团队用 Harness 思想搭建“接口文档同步智能体”</h2>
+        <p class="lead">从背景到做法再到结果，重点看“哪些动作带来了变化”。</p></div></div>
+      <div class="case-grid">
+        <div class="case-col"><h4>背景</h4><p>某团队接口文档长期与代码不同步，人工维护成本高。</p><p>曾尝试直接让大模型写文档，但输出不稳定、格式混乱。</p></div>
+        <div class="case-col"><h4>做法</h4><ol class="steps compact"><li><span class="step-idx">01</span><div><p>上下文组装器按需检索变更的接口代码与历史文档</p></div></li><li><span class="step-idx">02</span><div><p>工具层封装代码检索、文档读写、Diff 生成三个 Function Calling 接口</p></div></li><li><span class="step-idx">03</span><div><p>循环控制器限制最多 5 轮并设置超时</p></div></li><li><span class="step-idx">04</span><div><p>护栏要求文档变更必须生成 Diff，供人工确认后才写入</p></div></li><li><span class="step-idx">05</span><div><p>评测器用 20 个历史变更 case 回归验证</p></div></li></ol></div>
+      </div>
+      <div class="metrics case-metrics"><div class="metric"><strong>50% → 95%</strong><span>文档同步及时率</span></div><div class="metric"><strong>30分 → 2分</strong><span>单次同步耗时</span></div><div class="metric"><strong>100%</strong><span>文档格式统一率</span></div></div>
+      <div class="case-lessons"><h4>关键经验</h4><ul class="list"><li>直接调用大模型与装配 Harness 的差距，就是 Demo 与产品的差距。</li><li>护栏（Diff 确认）让团队敢于放权——有确认位，才敢自动化。</li><li>评测 case 让每次改进都可验证：20 个历史 case 回归，改坏立刻发现。</li></ul></div>
+    </section>
+
+    <section class="lesson lab-block" id="lab">
+      <div class="sec-head"><span class="sec-num">◎</span><div>
+        <p class="kicker">动手实操 · 模块四 · 30分钟</p><h2>设计本组场景的 Harness 流程图</h2>
+        <p class="lead">掌握 Harness 五大组成，为本组一个重复性任务设计可落地的方案。</p></div></div>
+      <ol class="steps"><li><span class="step-idx">01</span><div><h4>① 选定任务</h4><p>选一个本组重复性任务：发布检查、日志排查、数据对账等。</p></div></li><li><span class="step-idx">02</span><div><h4>② 按画布逐栏填写</h4><p>喂什么上下文、封装哪些工具、循环怎么控、护栏设在哪、怎么评测。</p></div></li><li><span class="step-idx">03</span><div><h4>③ 标注多 Agent 分工</h4><p>如适用：哪个写、哪个测、接口如何约定。</p></div></li><li><span class="step-idx">04</span><div><h4>④ 各组 3 分钟路演</h4><p>讲师按“可行性、护栏完备性、评测可验证性”点评。</p></div></li><li><span class="step-idx">05</span><div><h4>⑤ 修订留档</h4><p>修订后作为第二天综合实战的备选方案。</p></div></li></ol>
+      <div class="lab-meta">
+        <div><h4>交付物</h4><ul class="checklist"><li>一张《Harness 设计画布》，五栏填满</li><li>工具的 Function Calling 接口定义：名称、入参、返回</li></ul></div>
+        <div><h4>验收要点</h4><ul class="list"><li>可行性：任务边界清晰，工具接口能对上既有系统</li><li>护栏完备性：危险操作有拦截，关键写入有人工确认位</li><li>评测可验证性：完成判定与质量打分可量化、可回归</li></ul></div>
+      </div>
+    </section>
+
+    <section class="lesson takeaways" id="takeaways">
+      <p class="kicker">本模块要点</p>
+      <h2>带走这 6 条</h2>
+      <ol class="take-list"><li>成本 = 单轮公式 × 智能体的放大器，治理重点在隐性成本。</li><li>三招有顺序：缓存先做，分级路由其次，会话压缩常做。</li><li>上下文窗口是预算不是仓库：先排序、再去噪、后补长。</li><li>模型可以不确定，校验必须确定——不追求不出错，追求出错必被发现。</li><li>模型是发动机，Harness 是整车；效果差距越来越取决于工程质量。</li><li>同一个模型，装配得好是产品，装配不好是 Demo。</li></ol>
+    </section>
+
+    <section class="lesson" id="cheatsheet">
+      <div class="sec-head"><span class="sec-num">▤</span><div>
+        <p class="kicker">一页速查</p><h2>贴在工位上的那一页</h2>
+        <p class="lead">回顾时只看这一块，就够用了。</p></div></div>
+      <div class="cheat-grid"><div class="cheat"><h4>成本异常四查</h4><ul><li>查轮次：循环有没有上限</li><li>查上下文：是否越塞越多</li><li>查调用：同一请求是否反复发起</li><li>查模型：小活是否走了大模型</li></ul></div><div class="cheat"><h4>上下文喂料检查</h4><ul><li>先排序：最相关的放最显眼位置</li><li>再去噪：删掉与当前任务无关的片段</li><li>后补长：确认不够再扩大范围</li><li>三类信息永不压缩：任务目标、关键约束、验收标准</li></ul></div><div class="cheat"><h4>Harness 画布五栏自检</h4><ul><li>上下文：喂什么、怎么排</li><li>工具：接口名、入参、返回、错误码</li><li>循环：最大轮数、超时、降级</li><li>护栏：拦截规则、人工确认位</li><li>评测：完成判定、质量打分、失败归因</li></ul></div></div>
+      <p class="cheat-more"><a href="resources.html">查看全部速查表与模板 <span aria-hidden="true">→</span></a></p>
+    </section>
+
+    <nav class="pager-row" aria-label="模块导航"><a class="pager prev" href="module-3.html"><span>上一模块</span><strong>模块三　团队规范与安全红线</strong></a><a class="pager next" href="module-5.html"><span>下一模块</span><strong>模块五　智能体应用构建</strong></a></nav>
+  </article>
+</div>
+
+</main><footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <span class="brand-mark">AI</span>
+      <p><strong>AI辅助研发提效与智能体应用实战</strong><br>国网电商科技有限公司 · 一线技术人员培训</p>
+    </div>
+    <div class="footer-col">
+      <h5>课程</h5>
+      <a href="syllabus.html">课程大纲</a><a href="labs.html">实操工坊</a>
+      <a href="cases.html">案例库</a><a href="quiz.html">自测闯关</a>
+    </div>
+    <div class="footer-col">
+      <h5>八个模块</h5>
+      <a href="module-1.html">D1 · AI研发提效全景</a><a href="module-2.html">D1 · AI编码进阶</a><a href="module-3.html">D1 · 团队规范与安全红线</a><a href="module-4.html">D1 · 深度问题与Harness工程</a><a href="module-5.html">D2 · 智能体应用构建</a><a href="module-6.html">D2 · 提示词工程实战</a><a href="module-7.html">D2 · 综合实战</a><a href="module-8.html">D2 · 保密前提下的AI办公实战</a>
+    </div>
+    <div class="footer-col">
+      <h5>资料</h5>
+      <a href="resources.html">速查表与模板</a><a href="glossary.html">术语表</a>
+      <a href="about.html">讲师与课程说明</a><a href="search.html">站内检索</a>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <span>内容整理自两天课程课件（共 193 页）· 内部培训使用</span>
+    <span>关俊利 · 2天 · 12小时</span>
+  </div>
+</footer>
+<button class="to-top" type="button" data-to-top aria-label="回到顶部">↑</button>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>
