@@ -719,12 +719,13 @@ def build_labs() -> None:
         m = MODULES[lab["id"] - 1]
         tiles.append(f"""<a class="lab-tile" href="#lab-{lab['id']}" data-day="{m['day']}">
   <span class="lt-top"><span class="lt-no">{lab['no']}</span><span class="lt-dur">{esc(lab['duration'])}</span></span>
-  <strong>{inline(lab['title'])}</strong>
-  <span class="lt-meta">{len(lab['steps'])} 步 · {len(lab['prompts'])} 条提示词</span>
+  <strong class="lt-title">{inline(lab['title'])}</strong>
+  <span class="lt-foot"><span>{len(lab['steps'])} 步</span><span>{len(lab['prompts'])} 条提示词</span><span class="lt-arrow" aria-hidden="true">→</span></span>
 </a>""")
 
     chips = "".join(
-        f'<a class="lab-chip" href="#lab-{lab["id"]}"><span>{lab["id"]:02d}</span>{esc(lab["no"])}</a>'
+        f'<a class="lab-chip" href="#lab-{lab["id"]}" data-chip="{lab["id"]}">'
+        f'<span>{lab["id"]:02d}</span>{esc(lab["no"])}</a>'
         for lab in LC.LABS)
 
     plays = []
@@ -741,11 +742,19 @@ def build_labs() -> None:
         deliver = "".join(f"<li>{inline(x)}</li>" for x in lab["deliverables"])
         criteria = "".join(f"<li>{inline(x)}</li>" for x in lab["criteria"])
         pitfalls = "".join(f"<li>{inline(x)}</li>" for x in lab["pitfalls"])
-        plays.append(f"""<section class="lab-play" id="lab-{mid}" data-day="{day}">
+        plays.append(f"""<section class="lab-play" id="lab-{mid}" data-day="{day}" data-lab="{mid}">
   <header class="play-head">
-    <p class="play-kicker">{esc(lab['no'])} · {esc(lab['duration'])} · <a href="module-{mid}.html#lab">对应讲义</a></p>
-    <h2>{inline(lab['title'])}</h2>
-    <p class="play-scene">{inline(lab['scene'])}</p>
+    <span class="ph-index" aria-hidden="true">{mid:02d}</span>
+    <div class="ph-main">
+      <p class="play-kicker"><span class="pk-no">{mid:02d}</span>{esc(lab['no'])} · {esc(lab['duration'])} · <a href="module-{mid}.html#lab">对应讲义</a></p>
+      <h2>{inline(lab['title'])}</h2>
+      <p class="play-scene">{inline(lab['scene'])}</p>
+    </div>
+    <dl class="ph-meta">
+      <div><dt>步骤</dt><dd>{len(lab['steps'])}</dd></div>
+      <div><dt>提示词</dt><dd>{len(lab['prompts'])}</dd></div>
+      <div><dt>时长</dt><dd>{esc(lab['duration'])}</dd></div>
+    </dl>
   </header>
   <div class="play-cols">
     <div class="play-main">
@@ -757,13 +766,24 @@ def build_labs() -> None:
       </div>
     </div>
     <aside class="play-side">
-      <div class="deliver-box"><h4>交付物</h4><ul class="checklist">{deliver}</ul></div>
-      <div class="criteria-box"><h4>验收要点</h4><ul class="list">{criteria}</ul></div>
+      <div class="side-card">
+        <div class="side-block"><h4>交付物</h4><ul class="checklist">{deliver}</ul></div>
+        <div class="side-block"><h4>验收要点</h4><ul class="list">{criteria}</ul></div>
+      </div>
       <a class="side-link" href="module-{mid}.html#lab">回到讲义中的实操小节 <span aria-hidden="true">→</span></a>
     </aside>
   </div>
   <div class="pitfalls"><h4>常见踩坑</h4><ul>{pitfalls}</ul></div>
 </section>""")
+
+    rhythm = "".join(
+        f'<li><span class="rh-n">{i:02d}</span><h4>{inline(t)}</h4><p>{inline(d)}</p></li>'
+        for i, (t, d) in enumerate([
+            ("先看验收", "先读交付物与验收要点，再决定投入多少时间、砍掉哪些范围。"),
+            ("按步粘贴", "一条提示词只做一件事；把 <…> 换成自己的项目信息。"),
+            ("对照验收", "让 AI 逐条给证据，跑不通就带着报错回去，别让它「再看看」。"),
+            ("组内互评", "用同一套标准互相挑刺，记录必须修改项，比自我感觉可靠。"),
+        ], 1))
 
     body = f"""
 <section class="page-head">
@@ -777,22 +797,23 @@ def build_labs() -> None:
     </div>
   </div>
 </section>
-<section class="band">
+
+<section class="band band-tight">
   <div class="wrap">
-    <div class="band-head"><p class="eyebrow">怎么做</p><h2>每场实操都遵循同一套节奏</h2>
-      <p class="band-lead">提示词不是一次粘贴就完事：先让它复述与出方案，确认后再动手，最后用验收标准逼它自检。</p></div>
-    <div class="cards">
-      <div class="card"><span class="card-num">01</span><h4>先看验收</h4><p>先读交付物与验收要点，再决定投入多少时间、砍掉哪些范围。</p></div>
-      <div class="card"><span class="card-num">02</span><h4>按步粘贴</h4><p>一条提示词只做一件事；把 &lt;…&gt; 换成自己的项目信息。</p></div>
-      <div class="card"><span class="card-num">03</span><h4>对照验收</h4><p>让 AI 逐条给证据，跑不通就带着报错回去，不要口头让它“再看看”。</p></div>
-      <div class="card"><span class="card-num">04</span><h4>组内互评</h4><p>用同一套标准互相挑刺，记录必须修改项，比自我感觉可靠。</p></div>
+    <div class="band-head band-head-row">
+      <div><p class="eyebrow">怎么做</p><h2>每场实操都遵循同一套节奏</h2></div>
+      <p class="band-aside">先复述、再确认、后自检：一条提示词只做一件事。</p>
     </div>
+    <ol class="rhythm">{rhythm}</ol>
   </div>
 </section>
-<section class="band band-alt">
+
+<section class="band band-alt band-tight">
   <div class="wrap">
-    <div class="band-head"><p class="eyebrow">全部实操</p><h2>八场实操清单</h2>
-      <p class="band-lead">点击进入任意一场，查看准备、步骤、提示词、交付物与踩坑提醒。</p></div>
+    <div class="band-head band-head-row">
+      <div><p class="eyebrow">全部实操</p><h2>八场实操清单</h2></div>
+      <p class="band-aside">点开任意一场，直接跳到步骤与提示词。</p>
+    </div>
     <div class="lab-grid">{"".join(tiles)}</div>
   </div>
 </section>

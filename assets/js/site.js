@@ -149,6 +149,49 @@
     targets.forEach(function (t) { spy.observe(t); });
   }
 
+  /* ---------------------------------------------------------------- lab switcher */
+  var chips = Array.prototype.slice.call(doc.querySelectorAll("[data-chip]"));
+  var labSections = Array.prototype.slice.call(doc.querySelectorAll(".lab-play"));
+  if (chips.length && labSections.length) {
+    var chipMap = {};
+    chips.forEach(function (a) { chipMap[a.getAttribute("data-chip")] = a; });
+
+    var setActiveChip = function (id) {
+      chips.forEach(function (a) { a.classList.remove("is-active"); });
+      var chip = chipMap[id];
+      if (!chip) return;
+      chip.classList.add("is-active");
+      var bar = chip.parentElement;
+      if (bar && bar.scrollWidth > bar.clientWidth + 8) {
+        var left = chip.offsetLeft - bar.clientWidth / 2 + chip.offsetWidth / 2;
+        bar.scrollTo({ left: Math.max(0, left), behavior: reduceMotion ? "auto" : "smooth" });
+      }
+    };
+
+    var headerH = parseInt(window.getComputedStyle(doc.documentElement)
+      .getPropertyValue("--header-h"), 10) || 66;
+    var syncChip = function () {
+      var line = headerH + 118;
+      var current = null;
+      labSections.forEach(function (sec) {
+        if (sec.getBoundingClientRect().top <= line) current = sec;
+      });
+      setActiveChip(current ? current.getAttribute("data-lab") : null);
+    };
+
+    var lastSync = 0;
+    var onLabScroll = function () {
+      var now = Date.now();
+      if (now - lastSync < 50) return;
+      lastSync = now;
+      syncChip();
+    };
+    window.addEventListener("scroll", onLabScroll, { passive: true });
+    window.addEventListener("resize", syncChip);
+    window.addEventListener("hashchange", syncChip);
+    syncChip();
+  }
+
   /* ---------------------------------------------------------------- reveal */
   if (!reduceMotion && "IntersectionObserver" in window) {
     var revealables = doc.querySelectorAll(".lesson, .band-head, .module-card, .syl-mod");
