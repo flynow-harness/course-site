@@ -345,5 +345,59 @@
     });
   }
 
+  /* ---------------------------------------------------------------- copy prompt */
+  doc.addEventListener("click", function (ev) {
+    var btn = ev.target.closest ? ev.target.closest("[data-copy]") : null;
+    if (!btn) return;
+    var card = btn.closest(".prompt");
+    var pre = card ? card.querySelector(".prompt-body") : null;
+    if (!pre) return;
+    var text = pre.innerText || pre.textContent || "";
+    var markDone = function () {
+      btn.textContent = "已复制";
+      btn.classList.add("is-copied");
+      setTimeout(function () {
+        btn.textContent = "复制";
+        btn.classList.remove("is-copied");
+      }, 1600);
+    };
+    var selectPrompt = function () {
+      try {
+        var range = doc.createRange();
+        range.selectNodeContents(pre);
+        var sel = window.getSelection ? window.getSelection() : null;
+        if (!sel) return false;
+        sel.removeAllRanges();
+        sel.addRange(range);
+        btn.textContent = "已选中 · 按 Ctrl+C";
+        setTimeout(function () { btn.textContent = "复制"; }, 2600);
+        return true;
+      } catch (err) {
+        return false;
+      }
+    };
+    var fallback = function () {
+      var ta = doc.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      doc.body.appendChild(ta);
+      ta.select();
+      try {
+        var ok = doc.execCommand("copy");
+        if (ok) markDone(); else selectPrompt();
+      } catch (err) {
+        selectPrompt();
+      }
+      doc.body.removeChild(ta);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(markDone, fallback);
+    } else {
+      fallback();
+    }
+  });
+
   syncProgressUI();
 })();

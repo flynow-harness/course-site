@@ -21,6 +21,7 @@ CONTENT = os.path.join(ROOT, "content")
 sys.path.insert(0, CONTENT)
 
 import site_content as SC  # noqa: E402
+import labs_content as LC  # noqa: E402
 
 COURSE = SC.COURSE
 MODULES = []
@@ -699,26 +700,70 @@ def build_module(m, prev_m, next_m) -> None:
 
 
 # ---------------------------------------------------------------- labs
-def build_labs() -> None:
-    cards = []
-    for m in MODULES:
-        lab = m["lab"]
-        steps = "".join(f"<li><strong>{inline(s['title'])}</strong>{inline(s['text'])}</li>"
-                        for s in lab["steps"])
-        deliver = "".join(f"<li>{inline(x)}</li>" for x in lab["deliverables"])
-        cards.append(f"""<article class="lab-card" data-day="{m['day']}" id="lab-{m['id']}">
-  <div class="lab-card-head">
-    <span class="lab-day">{DAY_CN[m['day']]} · {esc(m['no'])}</span>
-    <span class="lab-dur">{esc(lab['duration'])}</span>
+def prompt_card(p, idx: int) -> str:
+    title = re.sub(r"^P\d+\s+", "", p["title"])
+    return f"""<article class="prompt">
+  <div class="prompt-head">
+    <div class="prompt-title"><span class="prompt-tag">P{idx}</span>
+      <h4>{inline(title)}</h4></div>
+    <button class="copy-btn" type="button" data-copy aria-label="复制这条提示词">复制</button>
   </div>
-  <h3>{inline(lab['title'])}</h3>
-  <p class="lab-goal">{inline(lab['goal'])}</p>
-  <details class="lab-details"><summary>展开实操步骤与交付物</summary>
-    <ol class="lab-steps">{steps}</ol>
-    <div class="lab-out"><h5>交付物</h5><ul class="checklist">{deliver}</ul></div>
-  </details>
-  <a class="lab-link" href="module-{m['id']}.html#lab">回到模块{esc(SC.CN_NUM[m['id']])}实操页 <span aria-hidden="true">→</span></a>
-</article>""")
+  <p class="prompt-when"><span>何时用</span>{inline(p['when'])}</p>
+  <pre class="prompt-body"><code>{esc(p['text'])}</code></pre>
+</article>"""
+
+
+def build_labs() -> None:
+    tiles = []
+    for lab in LC.LABS:
+        m = MODULES[lab["id"] - 1]
+        tiles.append(f"""<a class="lab-tile" href="#lab-{lab['id']}" data-day="{m['day']}">
+  <span class="lt-top"><span class="lt-no">{lab['no']}</span><span class="lt-dur">{esc(lab['duration'])}</span></span>
+  <strong>{inline(lab['title'])}</strong>
+  <span class="lt-meta">{len(lab['steps'])} 步 · {len(lab['prompts'])} 条提示词</span>
+</a>""")
+
+    chips = "".join(
+        f'<a class="lab-chip" href="#lab-{lab["id"]}"><span>{lab["id"]:02d}</span>{esc(lab["no"])}</a>'
+        for lab in LC.LABS)
+
+    plays = []
+    for lab in LC.LABS:
+        mid = lab["id"]
+        day = MODULES[mid - 1]["day"]
+        prep = "".join(f"<li>{inline(x)}</li>" for x in lab["prep"])
+        steps = "".join(
+            f"""<li><span class="ps-n">{s['n']}</span><div><h4>{inline(s['title'])}</h4>
+  <p class="ps-do">{inline(s['do'])}</p>
+  <p class="ps-expect"><span>看到</span>{inline(s['expect'])}</p></div></li>"""
+            for s in lab["steps"])
+        prompts = "".join(prompt_card(p, i) for i, p in enumerate(lab["prompts"], 1))
+        deliver = "".join(f"<li>{inline(x)}</li>" for x in lab["deliverables"])
+        criteria = "".join(f"<li>{inline(x)}</li>" for x in lab["criteria"])
+        pitfalls = "".join(f"<li>{inline(x)}</li>" for x in lab["pitfalls"])
+        plays.append(f"""<section class="lab-play" id="lab-{mid}" data-day="{day}">
+  <header class="play-head">
+    <p class="play-kicker">{esc(lab['no'])} · {esc(lab['duration'])} · <a href="module-{mid}.html#lab">对应讲义</a></p>
+    <h2>{inline(lab['title'])}</h2>
+    <p class="play-scene">{inline(lab['scene'])}</p>
+  </header>
+  <div class="play-cols">
+    <div class="play-main">
+      <div class="play-block"><p class="play-label">准备</p><ul class="prep-list">{prep}</ul></div>
+      <div class="play-block"><p class="play-label">操作步骤</p><ol class="play-steps">{steps}</ol></div>
+      <div class="play-block"><p class="play-label">提示词 · 可直接复制</p>
+        <p class="play-hint">尖括号 <code>&lt;…&gt;</code> 处换成你自己的项目信息；一条提示词只做一件事，确认输出再进下一步。</p>
+        <div class="prompts">{prompts}</div>
+      </div>
+    </div>
+    <aside class="play-side">
+      <div class="deliver-box"><h4>交付物</h4><ul class="checklist">{deliver}</ul></div>
+      <div class="criteria-box"><h4>验收要点</h4><ul class="list">{criteria}</ul></div>
+      <a class="side-link" href="module-{mid}.html#lab">回到讲义中的实操小节 <span aria-hidden="true">→</span></a>
+    </aside>
+  </div>
+  <div class="pitfalls"><h4>常见踩坑</h4><ul>{pitfalls}</ul></div>
+</section>""")
 
     body = f"""
 <section class="page-head">
@@ -726,33 +771,44 @@ def build_labs() -> None:
     <nav class="crumbs" aria-label="面包屑"><a href="index.html">首页</a><span>/</span><span>实操工坊</span></nav>
     <p class="eyebrow">Workshops</p>
     <h1>实操工坊</h1>
-    <p class="page-lead">八个模块、八场实操。按“先看要求、再动手、后对照验收”的顺序做，每场都留下可带走的产出。</p>
+    <p class="page-lead">八个模块、八场实操。每场都有可直接复制的提示词与逐步操作：照着做，就能在 30–85 分钟里跑出可带走的产出。</p>
     <div class="stats-inline">
-      <span><strong>8</strong>场实操</span><span><strong>60%</strong>课堂时间</span><span><strong>5–6</strong>人一组</span>
+      <span><strong>8</strong>场实操</span><span><strong>{sum(len(l["prompts"]) for l in LC.LABS)}</strong>条提示词</span><span><strong>60%</strong>课堂时间</span><span><strong>5–6</strong>人一组</span>
     </div>
   </div>
 </section>
 <section class="band">
   <div class="wrap">
-    <div class="band-head"><p class="eyebrow">怎么做</p><h2>每场实操都遵循同一套节奏</h2></div>
+    <div class="band-head"><p class="eyebrow">怎么做</p><h2>每场实操都遵循同一套节奏</h2>
+      <p class="band-lead">提示词不是一次粘贴就完事：先让它复述与出方案，确认后再动手，最后用验收标准逼它自检。</p></div>
     <div class="cards">
-      <div class="card"><span class="card-num">01</span><h4>读要求</h4><p>先看本场的交付物与验收要点，再决定投入多少时间。</p></div>
-      <div class="card"><span class="card-num">02</span><h4>按步骤做</h4><p>步骤来自课件，顺序就是最短路径；卡住时回看对应知识点。</p></div>
-      <div class="card"><span class="card-num">03</span><h4>对照验收</h4><p>做完立即自检，不足的地方记进下一轮迭代清单。</p></div>
-      <div class="card"><span class="card-num">04</span><h4>组内互评</h4><p>用同一套标准互相挑刺，比自我感觉可靠。</p></div>
+      <div class="card"><span class="card-num">01</span><h4>先看验收</h4><p>先读交付物与验收要点，再决定投入多少时间、砍掉哪些范围。</p></div>
+      <div class="card"><span class="card-num">02</span><h4>按步粘贴</h4><p>一条提示词只做一件事；把 &lt;…&gt; 换成自己的项目信息。</p></div>
+      <div class="card"><span class="card-num">03</span><h4>对照验收</h4><p>让 AI 逐条给证据，跑不通就带着报错回去，不要口头让它“再看看”。</p></div>
+      <div class="card"><span class="card-num">04</span><h4>组内互评</h4><p>用同一套标准互相挑刺，记录必须修改项，比自我感觉可靠。</p></div>
     </div>
   </div>
 </section>
 <section class="band band-alt">
   <div class="wrap">
     <div class="band-head"><p class="eyebrow">全部实操</p><h2>八场实操清单</h2>
-      <p class="band-lead">点开任意一场，查看步骤、交付物与验收标准。</p></div>
-    <div class="lab-grid">{"".join(cards)}</div>
+      <p class="band-lead">点击进入任意一场，查看准备、步骤、提示词、交付物与踩坑提醒。</p></div>
+    <div class="lab-grid">{"".join(tiles)}</div>
+  </div>
+</section>
+
+<div class="lab-switch-wrap">
+  <nav class="wrap lab-switch" aria-label="实操快速跳转">{chips}</nav>
+</div>
+
+<section class="band lab-playbook">
+  <div class="wrap">
+    {"".join(plays)}
   </div>
 </section>
 """
     write("labs.html", page("实操工坊 · " + COURSE["title"],
-                            "八个模块的动手实操：步骤、交付物与验收要点。",
+                            "八场实操的提示词与逐步操作：每场都能照着做，含交付物与验收标准。",
                             "labs", body, page_class="page-labs"))
 
 
@@ -1087,6 +1143,13 @@ def build_search_index() -> None:
         entries.append({"p": m["id"], "a": f"module-{m['id']}.html#lab",
                         "t": plain(m["lab"]["title"]), "k": "实操",
                         "l": plain(m["lab"]["goal"]), "x": ""})
+    for lab in LC.LABS:
+        entries.append({
+            "p": lab["id"], "a": f"labs.html#lab-{lab['id']}",
+            "t": plain(lab["title"]), "k": f"实操 · {lab['no']}",
+            "l": plain(lab["scene"]),
+            "x": plain(" ".join(p["title"] + " " + p["text"] for p in lab["prompts"]))[:700],
+        })
     for g in SC.GLOSSARY:
         for t in g["terms"]:
             entries.append({"p": t["mod"], "a": f"glossary.html#term-{t['en'].lower().replace(' ', '-')}",
